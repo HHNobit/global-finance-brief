@@ -1,0 +1,286 @@
+{
+ "id": "ai",
+ "name": "AI 基礎建設",
+ "heat": "過熱與缺貨並存",
+ "date": "2026/12/28 11:10",
+ "title": "需求還沒降溫，瓶頸移到«記憶體、封裝、光通訊與電力»",
+ "verdict": "四大雲端公司的投資仍在倍增，但缺的不再只是 GPU。誰握有‹最缺的那一環›，誰就有議價權。最大的隱憂是支出已經開始吃掉現金流。",
+ "stats": [
+  [
+   "2,019 億美元",
+   "四大雲端 Q3 資本支出，年增 108%",
+   [
+    "Walnut",
+    "https://walnutinvest.com/stats/ai-capex-statistics"
+   ]
+  ],
+  [
+   "1,076 億美元",
+   "Nvidia 資料中心單季營收，年增 110%",
+   [
+    "TensorCore",
+    "https://tensorcore.si/ai-chip-market-share/"
+   ]
+  ],
+  [
+   "122 GW",
+   "GE Vernova 燃氣渦輪在手訂單與預約",
+   [
+    "GE Vernova 財報（SEC）",
+    "https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000162/gev3q2026form8-k10282026.pdf"
+   ]
+  ],
+  [
+   "−91 億美元",
+   "Alphabet 第三季自由現金流",
+   [
+    "Luminix",
+    "https://www.useluminix.com/reports/industry-analysis/ai-capex-2027-what-is-committed"
+   ]
+  ]
+ ],
+ "chart": {
+  "t": "2026 第三季資本支出（十億美元）",
+  "u": "",
+  "rows": [
+   [
+    "Amazon",
+    77.3
+   ],
+   [
+    "Alphabet",
+    51.4
+   ],
+   [
+    "Microsoft",
+    45.2
+   ],
+   [
+    "Meta",
+    34.9
+   ]
+  ],
+  "s": [
+   "Datacenter Scope",
+   "https://datacenterscope.com/ai-infrastructure/hyperscaler-capex-2026/"
+  ]
+ },
+ "trends": [
+  [
+   "資金還在«加速»",
+   "2026 全年指引：Amazon 約 2,200 億、Alphabet 1,950–2,050 億、Microsoft 約 1,700 億、Meta 1,350–1,450 億美元。Alphabet 已預告 2027 年會明顯增加。",
+   [
+    [
+     "Datacenter Scope",
+     "https://datacenterscope.com/ai-infrastructure/hyperscaler-capex-2026/"
+    ]
+   ]
+  ],
+  [
+   "«自研晶片»正在分食 Nvidia",
+   "第二季 Nvidia 仍拿下先進 AI 晶片 78%，Broadcom 已有 11%。Broadcom 的 AI 單季營收 167 億美元，年增 221%，成長比 Nvidia 更快。",
+   [
+    [
+     "Shashi Bellamkonda（引述 WSJ）",
+     "https://www.shashi.co/2026/12/nvidia-holds-78-of-ai-chips-as-google.html"
+    ],
+    [
+     "TensorCore",
+     "https://tensorcore.si/custom-ai-chips/"
+    ]
+   ]
+  ],
+  [
+   "瓶頸«換了位置»",
+   "HBM 三大廠明年產能多半已被訂走。CoWoS 封裝產能 2027 年估增約 80%，壓力會緩解。電力最慢：現在訂重型燃氣渦輪，‹2031 年才拿得到›。",
+   [
+    [
+     "AMCompute",
+     "https://www.amcompute.com/insights/hbm-shortage-2026"
+    ],
+    [
+     "Silicon Analysts",
+     "https://siliconanalysts.com/market/samsung-hbm4-ramp-cuts-sk-hynix-share-lead-to-9-points-2026-12-13"
+    ],
+    [
+     "Yahoo Finance",
+     "https://finance.yahoo.com/energy/articles/gas-turbine-shortage-just-became-210000180.html"
+    ]
+   ]
+  ],
+  [
+   "‹現金流壓力›浮現",
+   "Alphabet 與 Meta 第三季自由現金流都轉負。若營收跟不上，最先被砍的會是下一輪擴產訂單。",
+   [
+    [
+     "Luminix",
+     "https://www.useluminix.com/reports/industry-analysis/ai-capex-2027-what-is-committed"
+    ]
+   ]
+  ]
+ ],
+ "leaders": [
+  {
+   "n": "Nvidia",
+   "tag": "美國・上市",
+   "pos": "AI 晶片市占約 78%",
+   "plan": "投資 Coherent、Lumentum 各 20 億美元，先鎖住雷射供應",
+   "watch": "晶片法 1/1 起禁售 Blackwell 給中國",
+   "s": [
+    "Shashi Bellamkonda（引述 WSJ）",
+    "https://www.shashi.co/2026/12/nvidia-holds-78-of-ai-chips-as-google.html"
+   ]
+  },
+  {
+   "n": "Broadcom",
+   "tag": "美國・上市",
+   "pos": "自研晶片設計龍頭，替 Google 做 TPU",
+   "plan": "與 Marvell 合計約占自研晶片協作市場 95%",
+   "watch": "客戶集中在少數雲端巨頭",
+   "s": [
+    "Shashi Bellamkonda（引述 WSJ）",
+    "https://www.shashi.co/2026/12/nvidia-holds-78-of-ai-chips-as-google.html"
+   ]
+  },
+  {
+   "n": "台積電",
+   "tag": "台灣・上市",
+   "pos": "先進製程與 CoWoS 封裝核心",
+   "plan": "在亞利桑那與德州擴廠",
+   "watch": "海外成本與客戶過度集中",
+   "s": [
+    "Motley Fool",
+    "https://www.fool.com/investing/2026/12/24/taiwan-semiconductor-manufacturing-tsmc-just-posted-another-monster-month-of-sales-here-s-what-it-says-about-2027/"
+   ]
+  },
+  {
+   "n": "SK 海力士",
+   "tag": "韓國・上市",
+   "pos": "HBM 營收市占 44%，一年前是 56%",
+   "plan": "與 14 家客戶簽長約，涵蓋 2027–28 年過半產能",
+   "watch": "三星快速追上",
+   "s": [
+    "AMCompute",
+    "https://www.amcompute.com/insights/hbm-shortage-2026"
+   ]
+  },
+  {
+   "n": "三星電子",
+   "tag": "韓國・上市",
+   "pos": "HBM 市占 35%，一年前是 23%",
+   "plan": "擴大 HBM4 出貨給 Nvidia",
+   "watch": "良率與價格能否守住",
+   "s": [
+    "Silicon Analysts",
+    "https://siliconanalysts.com/market/samsung-hbm4-ramp-cuts-sk-hynix-share-lead-to-9-points-2026-12-13"
+   ]
+  },
+  {
+   "n": "GE Vernova",
+   "tag": "美國・上市",
+   "pos": "燃氣渦輪龍頭",
+   "plan": "年產能 20 GW，2028 年拉到 24 GW",
+   "watch": "122 GW 中有不少是預約，不是確定訂單",
+   "s": [
+    "GE Vernova 財報（SEC）",
+    "https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000162/gev3q2026form8-k10282026.pdf"
+   ]
+  }
+ ],
+ "rising": [
+  {
+   "n": "Cerebras",
+   "tag": "美國・2026 上市",
+   "pos": "整片晶圓做成一顆晶片，主打推論速度",
+   "plan": "第三季核心營收 2.31 億美元，新增兩家大型雲端客戶",
+   "watch": "營收仍依賴少數大客戶",
+   "s": [
+    "Cerebras 財報（SEC）",
+    "https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073366/cbrsannouncesfinancialresu.htm"
+   ]
+  },
+  {
+   "n": "Etched",
+   "tag": "美國・未上市",
+   "pos": "只為 Transformer 模型設計的晶片",
+   "plan": "估值約 210 億美元，合約逾 10 億，首套機櫃已交付",
+   "watch": "還沒證明能大量生產",
+   "s": [
+    "NewMarketPitch",
+    "https://newmarketpitch.com/blogs/news/semiconductor-top-startups"
+   ]
+  },
+  {
+   "n": "Coherent／Lumentum",
+   "tag": "美國・上市",
+   "pos": "AI 光通訊的雷射供應商",
+   "plan": "共同封裝光學開始有營收。Marvell 已同意收購 Lumentum",
+   "watch": "2027 年良率與放量速度",
+   "s": [
+    "Habesha Investor",
+    "https://thehabeshainvestor.substack.com/p/the-optical-bottleneck-copper-isnt"
+   ]
+  },
+  {
+   "n": "Bloom Energy",
+   "tag": "美國・上市",
+   "pos": "燃料電池，不必等電網就能供電",
+   "plan": "趁渦輪缺貨搶資料中心訂單",
+   "watch": "渦輪交貨後優勢會縮小",
+   "s": [
+    "Motley Fool",
+    "https://www.fool.com/investing/2026/12/04/gas-turbines-are-sold-out-thats-bloom-energys-opening-and-its-biggest-risk/"
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "n": "晶片設計",
+   "lv": 1,
+   "who": "Nvidia、Broadcom、Marvell、AMD",
+   "note": "競爭變多，議價力開始分散",
+   "tw": "世芯-KY、創意（ASIC 設計服務）"
+  },
+  {
+   "n": "代工與先進封裝",
+   "lv": 2,
+   "who": "台積電、矽品",
+   "note": "CoWoS 2027 年估增約 80%",
+   "tw": "台積電、日月光投控"
+  },
+  {
+   "n": "HBM 記憶體",
+   "lv": 3,
+   "who": "SK 海力士、三星、美光",
+   "note": "2027 年產能多已售出",
+   "tw": ""
+  },
+  {
+   "n": "光通訊",
+   "lv": 3,
+   "who": "Coherent、Lumentum、Broadcom",
+   "note": "高功率雷射與光引擎良率是限制",
+   "tw": "矽光子封裝與測試廠"
+  },
+  {
+   "n": "伺服器與散熱",
+   "lv": 1,
+   "who": "鴻海、廣達、緯創",
+   "note": "產能較充足，毛利較薄",
+   "tw": "台廠主場：組裝、散熱、電源"
+  },
+  {
+   "n": "電力設備",
+   "lv": 3,
+   "who": "GE Vernova、西門子能源、Bloom",
+   "note": "重型渦輪排到 2031 年",
+   "tw": "重電、變壓器、電線電纜外銷"
+  }
+ ],
+ "watch": [
+  "1 月底至 2 月初：四大雲端公佈第四季財報與 2027 年支出",
+  "1/1：美國晶片法成為法律，觀察中國是否反制",
+  "HBM 合約價：三星搶市占是否引發降價",
+  "自由現金流連續轉負的公司是否增加"
+ ]
+}

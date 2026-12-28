@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="zh-Hant"><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}body{width:1920px;height:1080px;overflow:hidden;font-family:"Noto Sans CJK TC";background:#00463c;color:#fff;position:relative}
+body.l{background:#fff;color:#10201c}
+#h{position:absolute;left:110px;top:64px;right:110px;font-size:74px;font-weight:900;line-height:1.22}
+#b{position:absolute;left:110px;right:110px;top:215px;height:560px}
+#c{position:absolute;left:0;right:0;bottom:104px;height:168px;background:#e6f5c8;color:#00332c;display:flex;align-items:center;justify-content:center;font-size:58px;font-weight:700}
+#s{position:absolute;right:110px;bottom:34px;font-size:28px;opacity:.8}
+.big{font-size:230px;font-weight:900;line-height:1.35;font-variant-numeric:tabular-nums}.sub{font-size:44px;line-height:1.5}
+.two{display:grid;grid-template-columns:1fr 1.27fr;gap:60px;height:100%;align-items:center}
+.row{display:grid;grid-template-columns:290px 1fr 220px;align-items:center;font-size:46px;height:72px}.row u{position:relative;height:44px;display:block}.row em{position:absolute;top:0;bottom:0}
+.c{display:grid;grid-template-columns:210px 200px 1fr;font-size:58px;padding:15px 24px;border-top:2px solid #fff4;align-items:center}.c b{font-size:58px}.k{background:#ff6f59;color:#1b0a06;border-color:#ff6f59}
+body{--k:#ffd84d;--w:#ff9c87}body.l{--k:#00735f;--w:#c8321c}#c{--k:#00705c;--w:#b3270f}i{font-style:normal;color:var(--k)}i.w{color:var(--w)}
+.l .c{border-color:#0003}
+</style><body><div id="h"></div><div id="b"></div><div id="s"></div><div id="c"></div><script>
+const ez=x=>1-(1-Math.min(1,Math.max(0,x)))**3;
+const bars=(a,p,z,k)=>a.map(([n,v],i)=>{const q=ez(p*1.8-i*.12),w=Math.abs(v)*k*q;return`<div class="row"><span>${n}</span><u><em style="left:${v<0?z-w:z}%;width:${w}%;background:${v<0?'#d8452f':'#00735f'}"></em></u><b style="text-align:right;opacity:${q};color:${v<0?'var(--w)':'var(--k)'}">${v>0?'+':'−'}${Math.abs(v)}%</b></div>`}).join('');
+const cal=(a,p)=>a.map(([d,t,x,k],i)=>{const q=ez(p*2-i*.2);return`<div class="c ${k?'k':''}" style="opacity:${q};transform:translateX(${(1-q)*60}px)"><b>${d}</b><span>${t}</span><span>${x}</span></div>`}).join('');
+const two=(n,s,r,p)=>`<div class="two"><div><div class="big" style="opacity:${ez(p*2)};transform:translateY(${(1-ez(p*2))*40}px)">${n}</div><div class="sub">${s}</div></div><div class="sub" style="font-size:74px;line-height:1.55;font-weight:700;opacity:${ez(p*2-.6)}">${r}</div></div>`;
+const S=[
+{h:'環球財經快報',b:p=>`<div style="font-size:112px;font-weight:900;line-height:1.3;opacity:${ez(p*2)}">«晶片»、«稀土»、«油價»<br>年底三條主線</div><div class="sub" style="margin-top:36px;opacity:${ez(p*2-.7)}">2026/12/28　本週與下週</div>`,c:['這是試做版，全片無聲，請看字幕'],s:''},
+{h:'美國晶片出口管制，«元旦生效»',b:p=>two('«1/1»','川普不簽也不否決<br>法案自動成為法律','出口晶片須能«驗證位置»<br>Blackwell ‹禁售中國›<br>違規‹罰則加重›',p),c:['國會無異議通過，«元旦起»成為法律','Nvidia 的 Blackwell 晶片‹不能再賣給中國›','北京已經抗議，並警告會‹報復›'],s:'來源：News4Jax、Chip Dispatch'},
+{l:1,h:'中國的下一張牌：«稀土»',b:p=>two('«7/10»','中美休兵延長到 2027 年這一天','但出口管制‹不在休兵範圍›<br>北京考慮«擴大稀土限制»<br>最嚴重可能‹全面禁運›',p),c:['中美休兵延長半年，稀土卻‹不在保障內›','路透引述消息：中國考慮擴大限制，«尚未定案»','馬達、風電、硬碟的«磁鐵供應»要留意'],s:'來源：Discovery Alert（引述路透）'},
+{h:'油輪接連出事，油價卻‹下跌›',b:p=>two('«'+(90.8-.91*ez(p*1.3)).toFixed(2)+'»','布蘭特原油，美元／桶<br>12/28 早盤 ‹−1%›','27 日兩起油輪‹遭擊中›<br>伊朗稱四艘觸雷，未獲證實<br>市場更在意«供過於求»',p),c:['荷莫茲海峽附近，油輪‹接連出事›','油價沒有上漲，布蘭特反而‹跌破 90 美元›','市場同時在擔心«供過於求»'],s:'來源：Straits Daily Brief、Global Eye 24'},
+{l:1,h:'中國工業利潤：主要靠«電子業»',b:p=>bars([['電子設備',103.1],['採礦',38.3],['製造業整體',16.4],['全部工業',14.8],['電力瓦斯供水',-17.6],['汽車',-28.5],['家具',-41.7]],p,30,.66),c:['11 月利潤只增 ‹4.9%›，10 月還有 20.1%','前 11 月，電子業利潤«翻倍»','汽車‹少了近三成›，家具‹少了四成›'],s:'1–11 月利潤年增率　來源：中國國家統計局，經路透、CGTN 報導'},
+{h:'三個熱門產業，«卡在哪裡»',b:p=>`<div style="display:grid;gap:26px;padding-top:20px">${[['AI','記憶體、封裝、光通訊、電力'],['低軌衛星','火箭不夠，送不上去'],['人形機器人','進工廠的不到兩成']].map(([n,v],i)=>`<div style="display:grid;grid-template-columns:480px 1fr;align-items:center;border-top:2px solid #fff4;padding-top:24px;opacity:${ez(p*2-i*.35)}"><b style="font-size:72px;color:var(--k)">${n}</b><span style="font-size:64px;font-weight:700">${v}</span></div>`).join('')}</div>`,c:['AI 需求還沒降溫，但電力設備‹排到 2031 年›','Amazon 衛星今年只發射了計畫的‹一半›','人形機器人多數用在‹表演和研究›'],s:'來源：Yahoo Finance、FourWeekMBA、Humanoids Daily'},
+{l:1,h:'三大央行，12 月«都升息»',b:p=>`<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:50px;padding-top:50px">${[['聯準會','«4.00–4.25%»'],['歐洲央行','«2.75%»'],['日本央行','«1.50%»']].map(([n,v],i)=>`<div style="border-top:6px solid currentColor;padding-top:26px;opacity:${ez(p*2-i*.35)}"><div class="sub">${n}</div><div style="font-size:92px;font-weight:900;white-space:nowrap">${v}</div></div>`).join('')}</div>`,c:['美國、歐洲、日本，12 月«全部升息»','日圓還是‹很弱›，1 美元約換 «162 日圓»'],s:'來源：路透、法巴銀行研究、Trader Factor'},
+{h:'本週看什麼（台北時間）',b:p=>cal([['12/29','','中國腿足機器人出口管制',1],['12/30','全天','日股今年最後交易日'],['12/31','03:00','聯準會 12 月會議紀錄',1],['1/1','','美國晶片法成為法律',1],['1/1','全天','美股休市']],p),c:['«週四凌晨三點»，聯準會公布會議紀錄','«機器人與晶片»，中美的新管制接連上路'],s:''},
+{l:1,h:'下週看什麼（台北時間）',b:p=>cal([['1/5','11:00','三星 CES 發表會'],['1/5','23:00','美國 ISM 製造業指數'],['1/6','','歐元區通膨；CES 開展'],['1/8','21:30','美國 12 月就業報告',1]],p),c:['下週重頭戲：1 月 8 日«美國就業報告»','上次就業人數‹減少 6 千›，這次預估«增加 7 萬»','每則新聞的來源連結，都在快報網頁'],s:'資訊整理，非投資建議　來源：Admiral Markets'}];
+const m=t=>t.replace(/«(.*?)»/g,"<i>$1</i>").replace(/‹(.*?)›/g,"<i class=w>$1</i>");
+function draw(i,p,k){const x=S[i];document.body.className=x.l?'l':'';h.innerHTML=m(x.h);b.innerHTML=m(x.b(p));c.innerHTML="<span>"+m(x.c[k])+"</span>";s.textContent=x.s}
+</script></body></html>

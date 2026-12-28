@@ -1,0 +1,753 @@
+{
+ "date": "2026-12-28",
+ "wd": "週一",
+ "made": "2026/12/28 11:10",
+ "lead": "AI 還在搶產能，衛星缺火箭，機器人«還沒真正上工»",
+ "sum": "三個產業的共同點：需求不是問題，‹卡在供應鏈的某一環›。點進去看領頭企業、新興公司和供應鏈缺口。",
+ "items": [
+  {
+   "id": "chip-law",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/27",
+   "title": "美國晶片出口管制 1 月 1 日成為法律，川普不簽也不否決",
+   "fact": "國會無異議通過的法案將自動生效：先進晶片出口須具備«位置驗證»，Nvidia 的 Blackwell 晶片‹禁止售往中國›，違規罰則也加重。北京已抗議並警告會報復。",
+   "src": [
+    {
+     "n": "News4Jax",
+     "u": "https://www.news4jax.com/news/politics/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/"
+    },
+    {
+     "n": "Chip Dispatch",
+     "u": "https://chipdispatch.com/articles/chip-export-curbs-become-law-without-trump-s-signature"
+    }
+   ],
+   "dir": "轉折",
+   "trend": "管制從行政命令變成法律，之後‹很難放寬›。中國會加速自製晶片，美國業者則更依賴歐美與中東訂單。",
+   "ind": [
+    "-GPU 與 AI 晶片",
+    "+中國本土晶片",
+    "~伺服器與轉口貿易"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "rare-earth",
+   "cat": "資源",
+   "reg": "中俄",
+   "star": 3,
+   "when": "12/23–26",
+   "title": "中美休兵延到明年 7 月，但稀土管制不在保障範圍",
+   "fact": "休兵期限由 2027/1/10 延到 7/10。報導引述路透消息指出，若美國晶片法成真，北京正考慮擴大稀土限制，最嚴重可能‹全面禁運›，目前«尚未定案»。",
+   "src": [
+    {
+     "n": "Discovery Alert",
+     "u": "https://discoveryalert.com/analysis/rare-earth-investing-supply-risk-december-2026"
+    },
+    {
+     "n": "Canadian Mining Report",
+     "u": "https://www.canadianminingreport.com/blog/critical-minerals-weekly-roundup-the-latest-developments-in-canada-s-mining-sector"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "晶片法生效後，稀土最可能成為中國的«反制工具»。1/10 是第一個觀察點，擴大管制的暫緩期在這天到期。",
+   "ind": [
+    "+非中國稀土礦商",
+    "-電動車馬達",
+    "-風電",
+    "-機器人與硬碟"
+   ],
+   "tags": []
+  },
+  {
+   "id": "hormuz",
+   "cat": "資源",
+   "reg": "中東",
+   "star": 3,
+   "when": "12/26–28",
+   "title": "荷莫茲海峽油輪接連出事，油價卻小跌",
+   "fact": "英國海事機構 27 日通報兩起油輪遭投射物擊中。伊朗另稱有四艘油輪觸雷，但‹未獲獨立證實›。布蘭特原油週一早盤仍跌約 1%，報 «89.89 美元»。",
+   "src": [
+    {
+     "n": "Straits Daily Brief",
+     "u": "https://straits.live/briefs/2026-12-28"
+    },
+    {
+     "n": "Oil & Gas Middle East",
+     "u": "https://www.oilandgasmiddleeast.com/news/hormuz-mines-iran-tanker-claim"
+    },
+    {
+     "n": "Global Eye 24",
+     "u": "https://globaleye24.com/news/oil-slips-as-hormuz-tanker-attacks-continue-7319"
+    }
+   ],
+   "dir": "僵持",
+   "trend": "危機已超過 300 天，市場漸漸麻痺。短期油價看供過於求，但若航運真的中斷，‹反彈會很急›。",
+   "ind": [
+    "-航空與海運",
+    "~塑化",
+    "+美國油氣出口"
+   ],
+   "tags": []
+  },
+  {
+   "id": "china-profit",
+   "cat": "總經",
+   "reg": "中俄",
+   "star": 3,
+   "when": "12/27",
+   "title": "中國工業利潤只增 4.9%，AI 與汽車兩個世界",
+   "fact": "11 月增速從 10 月的 20.1% 急降，是 8 月以來最弱。前 11 月電子業«利潤翻倍»，汽車業‹少了 28.5%›，家具業‹少了 41.7%›。",
+   "chart": 1,
+   "src": [
+    {
+     "n": "Free Malaysia Today",
+     "u": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
+    },
+    {
+     "n": "路透／WHBL",
+     "u": "https://whbl.com/2026/12/26/chinas-industrial-profits-rise-14-8-in-january-november/"
+    },
+    {
+     "n": "CGTN",
+     "u": "https://news.cgtn.com/news/2026-12-27/China-s-industrial-profits-rise-14-8-year-on-year--1Td5PoZE0ec/p.html"
+    }
+   ],
+   "dir": "分化",
+   "trend": "AI 出口撐起整體數字，內需產業卻持續萎縮。«兩極化»會讓中國廠商更積極低價外銷。",
+   "ind": [
+    "+電子零組件",
+    "-汽車",
+    "-家具與傳產"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "boj",
+   "cat": "政策",
+   "reg": "日韓",
+   "star": 3,
+   "when": "12/28",
+   "title": "日銀會議意見公布：弱日圓是升息理由，但內部分歧",
+   "fact": "12 月以 «7 比 2» 升息到 1.5%。有委員認為不升息的風險很大，兩名反對者則想先看消費回溫。經濟學家預期明年 3 月底前升到 «1.75%»。",
+   "src": [
+    {
+     "n": "路透／WHTC",
+     "u": "https://whtc.com/2026/12/27/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows/"
+    },
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/"
+    }
+   ],
+   "dir": "持續",
+   "trend": "方向是繼續升息，爭議只在速度。下次會議在 1/21–22。升息若加快，‹日圓套利資金回流›會衝擊全球股市。",
+   "ind": [
+    "+日本銀行保險",
+    "-日本出口商",
+    "~全球科技股"
+   ],
+   "tags": []
+  },
+  {
+   "id": "fed",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/28",
+   "title": "聯準會 12 月升息後，週四凌晨公布會議紀錄",
+   "fact": "12 月 9 日利率升到 «4.00%–4.25%»，市場押注明年至少‹再升兩次›。美元今年約漲 8%，是 2022 年以來最大年漲幅。",
+   "src": [
+    {
+     "n": "路透／AOL",
+     "u": "https://www.aol.com/articles/stocks-hesitant-us-bill-curb-010434000.html"
+    },
+    {
+     "n": "Trader Factor",
+     "u": "https://traderfactor.com/outlook-this-week-fomc-minutes-year-end-trading/"
+    }
+   ],
+   "dir": "持續",
+   "trend": "利率往上、美元走強的組合還沒結束，對高估值科技股最不利。",
+   "ind": [
+    "+銀行",
+    "-房地產",
+    "-高負債成長股"
+   ],
+   "tags": []
+  },
+  {
+   "id": "hbm",
+   "cat": "產業",
+   "reg": "日韓",
+   "star": 3,
+   "when": "12/13",
+   "title": "三星追上來了：HBM 市占與 SK 海力士只差 9 個百分點",
+   "fact": "Counterpoint 統計第三季 HBM 營收市占，SK 海力士 44%、«三星 35%»、美光 21%。一年前前兩名還差 33 個百分點。",
+   "src": [
+    {
+     "n": "Silicon Analysts",
+     "u": "https://siliconanalysts.com/market/samsung-hbm4-ramp-cuts-sk-hynix-share-lead-to-9-points-2026-12-13"
+    },
+    {
+     "n": "AMCompute",
+     "u": "https://www.amcompute.com/insights/hbm-shortage-2026"
+    }
+   ],
+   "dir": "轉折",
+   "trend": "從一家獨大變成三強競爭。買方議價力上升，«價格»可能比缺貨更早反映。",
+   "ind": [
+    "+AI 伺服器",
+    "-SK 海力士毛利",
+    "+HBM 設備材料"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "robot-export",
+   "cat": "政策",
+   "reg": "中俄",
+   "star": 3,
+   "when": "12/1–29",
+   "title": "中國管制腿足機器人出口，12 月 29 日生效",
+   "fact": "管制在 12 月 1 日公布，消息當天宇樹股價‹跌 8%›。美國 FCC 則在 7 月先禁止了新的外國製先進機器人裝置。",
+   "src": [
+    {
+     "n": "Humanoids Daily",
+     "u": "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+    }
+   ],
+   "dir": "轉折",
+   "trend": "中美互相設限，人形機器人走向«兩套供應鏈»。非中國零件商有機會，但成本會比較高。",
+   "ind": [
+    "-中國機器人出口商",
+    "+日歐減速機與螺桿",
+    "-美國研究單位"
+   ],
+   "tags": [
+    "機器人"
+   ]
+  },
+  {
+   "id": "copper",
+   "cat": "資源",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/26",
+   "title": "智利 Los Bronces 銅礦停工再延 15 個工作天",
+   "fact": "英美資源旗下這座礦場因排水流入聖地牙哥附近河川而停工。上海期銅主力合約報每噸 «92,200 元»人民幣，單週漲 1.5%。",
+   "src": [
+    {
+     "n": "Morgan Downey Commodity News",
+     "u": "https://commoditynews.morgandowney.com/news"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "短期供應變緊，但銅價 2026 年高點後已大幅回落。長期需求仍由«電網與資料中心»支撐。",
+   "ind": [
+    "+銅礦商",
+    "-電線電纜",
+    "-PCB 與銅箔"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ttf",
+   "cat": "資源",
+   "reg": "歐盟",
+   "star": 2,
+   "when": "12/14–23",
+   "title": "歐洲天然氣跌到四個月低點，德國庫存卻只剩 45%",
+   "fact": "美國液化天然氣大量到港，加上天氣偏暖，荷蘭 TTF 期貨週三結算價為每千度 «66.5 歐元»。德國儲氣率在 12 月中‹約 45%›。",
+   "src": [
+    {
+     "n": "Anadolu",
+     "u": "https://www.aa.com.tr/en/energy/natural-gas/european-gas-prices-hit-four-month-low-on-easing-iran-tensions/61718"
+    },
+    {
+     "n": "OilPrice",
+     "u": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html"
+    },
+    {
+     "n": "Admiral Markets",
+     "u": "https://admiralmarkets.com/analytics/traders-blog/german-gas-storage-december-2026"
+    }
+   ],
+   "dir": "降溫",
+   "trend": "美國液化天然氣正在取代庫存的角色。價格便宜但‹緩衝很薄›，一波寒流就能翻轉。",
+   "ind": [
+    "+歐洲化工與鋼鐵",
+    "+美國 LNG 出口",
+    "-高成本天然氣商"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ecb",
+   "cat": "政策",
+   "reg": "歐盟",
+   "star": 2,
+   "when": "12/21",
+   "title": "歐洲央行今年第三度升息，存款利率到 2.75%",
+   "fact": "新預測認為通膨要到 «2029 年»才回到 2%。法巴銀行研判升息循環結束，市場卻仍押注 3 月再升。",
+   "src": [
+    {
+     "n": "法巴銀行研究",
+     "u": "https://economic-research.bnpparibas.com/en/articles/econews-of-21-december-2026"
+    }
+   ],
+   "dir": "轉折",
+   "trend": "升息可能接近尾聲，但專業機構與市場‹看法相反›，3 月是分水嶺。",
+   "ind": [
+    "+歐洲銀行",
+    "-營建與房地產"
+   ],
+   "tags": []
+  },
+  {
+   "id": "kospi",
+   "cat": "產業",
+   "reg": "日韓",
+   "star": 2,
+   "when": "12/28",
+   "title": "韓股開盤跌逾 1%，SK 海力士與三星領跌",
+   "fact": "KOSPI 開盤‹跌約 1.4%›，SK 海力士一度跌 2.8%，三星跌 1.9%。兩家公司占大盤市值的比重，已從 6 月的 57.1% 降到 12 月 11 日的 «44.6%»。",
+   "src": [
+    {
+     "n": "TokenPost",
+     "u": "https://www.tokenpost.com/news/investing/82776"
+    },
+    {
+     "n": "Bloomingbit",
+     "u": "https://en.bloomingbit.io/feed/news/127453"
+    },
+    {
+     "n": "首爾經濟日報",
+     "u": "https://en.sedaily.com/market/2026/12/14/samsung-sk-hynix-weight-in-kospi-falls-to-7-month-low"
+    }
+   ],
+   "dir": "降溫",
+   "trend": "記憶體獲利仍強，股價卻先跌，代表市場在擔心«2027 年供給增加»。",
+   "ind": [
+    "-記憶體股",
+    "~HBM 設備材料"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "nvda",
+   "cat": "企業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/26",
+   "title": "Nvidia 一週大跌又大漲，信評遭標普調降",
+   "fact": "22 日‹跌 4.6%›，隔天漲回 4.36%，聖誕夜收 141.83 美元。標普把信用評等降到 ‹AA-›，展望負面。",
+   "src": [
+    {
+     "n": "FinanceFeeds",
+     "u": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/"
+    }
+   ],
+   "dir": "震盪",
+   "trend": "基本面強，但政策風險與信評調降讓股價波動放大。自研晶片搶市占是‹更長期的威脅›。",
+   "ind": [
+    "~GPU 供應鏈",
+    "+自研 ASIC",
+    "+散熱與電源"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "aes",
+   "cat": "企業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12 月",
+   "title": "基金出手搶電力：AES 收購案達 334 億美元",
+   "fact": "由 Global Infrastructure Partners 與 EQT 基礎建設基金領軍，在 M&A News 的統計中是美國 12 月«金額最大»的併購案。",
+   "src": [
+    {
+     "n": "M&A News",
+     "u": "https://www.acquisitionsnews.com/top-mergers-and-acquisitions/united-states-december-2026"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "電力從公用事業變成 AI 投資的一環，基金搶的是«已經能發電的資產»。",
+   "ind": [
+    "+電網與變壓器",
+    "+儲能",
+    "-用電大戶"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "tsmc",
+   "cat": "企業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/24",
+   "title": "台積電 11 月營收年增 63.5%，將在德州蓋 2 奈米廠",
+   "fact": "11 月營收 169.9 億美元。德州新廠計畫投資 «226 億美元»，與亞利桑那園區並行。",
+   "src": [
+    {
+     "n": "Motley Fool",
+     "u": "https://www.fool.com/investing/2026/12/24/taiwan-semiconductor-manufacturing-tsmc-just-posted-another-monster-month-of-sales-here-s-what-it-says-about-2027/"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "需求強到海外擴產仍值得做，但‹成本會墊高›，並牽動供應鏈跟著外移。",
+   "ind": [
+    "+設備與廠務工程",
+    "+先進封裝",
+    "-成熟製程代工"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "leo",
+   "cat": "產業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/26",
+   "title": "Amazon 衛星網路進度落後，今年只發射計畫的一半",
+   "fact": "原訂超過 20 次，‹實際 10 次›。目前 452 顆在軌，Starlink 有 11,164 顆。",
+   "src": [
+    {
+     "n": "TechHelp",
+     "u": "https://techhelp.ca/amazon-leo-2026-launch-shortfall-starlink/"
+    },
+    {
+     "n": "FourWeekMBA",
+     "u": "https://fourweekmba.com/amazon-leo-10-of-20-launches-2026-4-percent-of-starlink/"
+    }
+   ],
+   "dir": "持續",
+   "trend": "衛星製造已不是問題，«火箭運能»才是。發射商議價力上升，也讓 Amazon 得向對手 SpaceX 買發射。",
+   "ind": [
+    "+火箭發射",
+    "~衛星零組件",
+    "-落後的星系營運商"
+   ],
+   "tags": [
+    "低軌衛星"
+   ]
+  },
+  {
+   "id": "russia",
+   "cat": "資源",
+   "reg": "中俄",
+   "star": 2,
+   "when": "12/16–26",
+   "title": "俄羅斯續禁汽油出口，明年原油產量估再減 3.4%",
+   "fact": "汽油出口禁令維持到 1 月 31 日，1 月中決定是否延長。標普全球能源預估 2027 年日產量降到 ‹850 萬桶›。",
+   "src": [
+    {
+     "n": "News Minimalist",
+     "u": "https://www.newsminimalist.com/articles/russia-extends-gasoline-export-ban-as-economy-shows-resilience-ccab966c"
+    },
+    {
+     "n": "Charter97（引述生意人報）",
+     "u": "https://charter97.org/en/news/2026/12/16/709203/"
+    }
+   ],
+   "dir": "持續",
+   "trend": "制裁、煉油廠受襲與設備不足一起壓低產量，‹結構性減產›會抵銷部分全球過剩。",
+   "ind": [
+    "+中東與美國產油商",
+    "-柴油與汽油用戶"
+   ],
+   "tags": []
+  },
+  {
+   "id": "eu-sanction",
+   "cat": "政策",
+   "reg": "歐盟",
+   "star": 2,
+   "when": "12/17",
+   "title": "歐盟通過第 22 輪對俄制裁",
+   "fact": "新增«逾 160 名»個人與實體，鎖定軍工等領域。",
+   "src": [
+    {
+     "n": "CEPR",
+     "u": "https://cepr.net/publications/sanctions-watch-december-2026/"
+    }
+   ],
+   "dir": "持續",
+   "trend": "制裁一輪輪加碼，重點轉向繞道的第三國，跨境交易的‹合規成本›會繼續上升。",
+   "ind": [
+    "-航運與貿易金融",
+    "+國防工業"
+   ],
+   "tags": []
+  },
+  {
+   "id": "lithium",
+   "cat": "資源",
+   "reg": "中俄",
+   "star": 1,
+   "when": "12 月月報",
+   "title": "鋰價跌到一年低點，中國停礦的支撐退場",
+   "fact": "Sprott 月報指出，江西枧下窩礦停產帶來的漲勢‹已經消退›，鎳價則走升。",
+   "src": [
+    {
+     "n": "Sprott",
+     "u": "https://sprott.com/insights/critical-materials-mining-monthly-december-2026/"
+    }
+   ],
+   "dir": "降溫",
+   "trend": "供給仍多於需求，停礦只帶來短暫反彈。",
+   "ind": [
+    "+電池與電動車",
+    "-鋰礦商"
+   ],
+   "tags": []
+  },
+  {
+   "id": "tesla",
+   "cat": "企業",
+   "reg": "美洲",
+   "star": 1,
+   "when": "12/27",
+   "title": "特斯拉交出第一輛客戶 Cybercab",
+   "fact": "上週完成«首輛交車»，自駕計程車從展示走到銷售階段。",
+   "src": [
+    {
+     "n": "Drive Tesla",
+     "u": "https://driveteslacanada.ca/news/drive-tesla-download-december-21-27"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "真正的考驗是量產速度與各州法規，短期對營收貢獻有限。",
+   "ind": [
+    "+車用感測與運算",
+    "-叫車平台"
+   ],
+   "tags": [
+    "AI"
+   ]
+  }
+ ],
+ "market": [
+  {
+   "n": "道瓊",
+   "v": "50,539",
+   "c": "週 +1.95%",
+   "t": "12/24 收盤",
+   "u": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502"
+  },
+  {
+   "n": "那斯達克 100",
+   "v": "28,004",
+   "c": "週 +0.64%",
+   "t": "12/24 收盤",
+   "u": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502"
+  },
+  {
+   "n": "標普 500",
+   "v": "7,431",
+   "c": "週漲幅來源不一",
+   "t": "12/24 收盤",
+   "u": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502"
+  },
+  {
+   "n": "KOSPI",
+   "v": "5,173",
+   "c": "−1.40%",
+   "t": "12/28 開盤",
+   "u": "https://en.bloomingbit.io/feed/news/127453"
+  },
+  {
+   "n": "布蘭特原油",
+   "v": "89.89",
+   "c": "−1.0%",
+   "t": "12/28 早盤，美元",
+   "u": "https://globaleye24.com/news/oil-slips-as-hormuz-tanker-attacks-continue-7319"
+  },
+  {
+   "n": "WTI 原油",
+   "v": "80.24",
+   "c": "−0.9%",
+   "t": "12/28 早盤，美元",
+   "u": "https://globaleye24.com/news/oil-slips-as-hormuz-tanker-attacks-continue-7319"
+  },
+  {
+   "n": "黃金",
+   "v": "3,647",
+   "c": "",
+   "t": "12/26 報價，美元",
+   "u": "https://commoditynews.morgandowney.com/news"
+  },
+  {
+   "n": "上海期銅",
+   "v": "92,200",
+   "c": "週 +1.5%",
+   "t": "12/26 報導，人民幣／噸",
+   "u": "https://commoditynews.morgandowney.com/news"
+  },
+  {
+   "n": "歐洲天然氣",
+   "v": "66.5",
+   "c": "四個月低點",
+   "t": "12/23 結算，歐元",
+   "u": "https://www.aa.com.tr/en/energy/natural-gas/european-gas-prices-hit-four-month-low-on-easing-iran-tensions/61718"
+  },
+  {
+   "n": "美元／日圓",
+   "v": "161.98",
+   "c": "",
+   "t": "12/28 早盤",
+   "u": "https://www.aol.com/articles/stocks-hesitant-us-bill-curb-010434000.html"
+  },
+  {
+   "n": "歐元／美元",
+   "v": "1.0700",
+   "c": "+0.2%",
+   "t": "12/28 早盤",
+   "u": "https://www.aol.com/articles/stocks-hesitant-us-bill-curb-010434000.html"
+  },
+  {
+   "n": "美元指數",
+   "v": "106.11",
+   "c": "持平",
+   "t": "12/28 早盤",
+   "u": "https://www.aol.com/articles/stocks-hesitant-us-bill-curb-010434000.html"
+  }
+ ],
+ "profit": [
+  [
+   "電子設備",
+   103.1
+  ],
+  [
+   "採礦",
+   38.3
+  ],
+  [
+   "製造業整體",
+   16.4
+  ],
+  [
+   "全部工業",
+   14.8
+  ],
+  [
+   "電力瓦斯供水",
+   -17.6
+  ],
+  [
+   "汽車",
+   -28.5
+  ],
+  [
+   "家具",
+   -41.7
+  ]
+ ],
+ "cal": [
+  [
+   "12/28",
+   "一",
+   "21:30",
+   "美國 11 月商品貿易",
+   0
+  ],
+  [
+   "12/29",
+   "二",
+   "",
+   "中國腿足機器人出口管制生效",
+   1
+  ],
+  [
+   "12/29",
+   "二",
+   "22:00",
+   "美國 20 大城市房價",
+   0
+  ],
+  [
+   "12/30",
+   "三",
+   "22:45",
+   "芝加哥採購經理人指數；日股今年最後交易日",
+   0
+  ],
+  [
+   "12/31",
+   "四",
+   "03:00",
+   "聯準會 12 月會議紀錄",
+   1
+  ],
+  [
+   "1/1",
+   "五",
+   "",
+   "美國晶片法成為法律；美股休市",
+   1
+  ],
+  [
+   "1/5",
+   "二",
+   "11:00",
+   "三星 CES 發表會",
+   0
+  ],
+  [
+   "1/5",
+   "二",
+   "23:00",
+   "美國 ISM 製造業指數、職缺數",
+   0
+  ],
+  [
+   "1/6",
+   "三",
+   "",
+   "歐元區通膨",
+   0
+  ],
+  [
+   "1/6",
+   "三",
+   "",
+   "CES 開展（至 1/9）",
+   0
+  ],
+  [
+   "1/8",
+   "五",
+   "21:30",
+   "美國 12 月就業報告",
+   1
+  ],
+  [
+   "1/10",
+   "日",
+   "",
+   "中國暫緩的稀土擴大管制，原定到期日",
+   1
+  ]
+ ],
+ "gaps": [
+  "拉丁美洲只收錄智利銅礦，歐盟的企業新聞也偏少，下一期會加強搜尋。",
+  "標普 500 的週漲幅，兩個來源分別寫 0.78% 與 1.78%，因此不列數字。",
+  "人形機器人出貨量各機構算法不同：上半年 Counterpoint 估逾 2.2 萬台，IDC 估近 2.5 萬台。"
+ ],
+ "hot_min": 3
+}

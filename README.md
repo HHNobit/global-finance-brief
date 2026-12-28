@@ -1,1 +1,10 @@
-# global-finance-brief
+# 環球財經快報
+
+AI、低軌衛星、人形機器人等產業的趨勢分析，加上每日國際財經新聞。
+
+網站：https://hhnobit.github.io/global-finance-brief/
+
+- 新聞與台股價量：每天早上更新
+- 產業分析與字幕短片：每週日更新
+
+內容由 AI 整理，可能有誤，僅供參考，不是投資建議。

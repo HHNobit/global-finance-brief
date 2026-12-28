@@ -1,0 +1,282 @@
+{
+ "id": "robot",
+ "name": "人形機器人",
+ "heat": "量放大，實用未到位",
+ "date": "2026/12/28 11:10",
+ "title": "出貨爆發，但進工廠工作的«不到兩成»",
+ "verdict": "中國靠低價與供應鏈拿下八成五出貨量，美國強在軟體與大型客戶。真正的分水嶺是‹能不能連續工作不需要人幫忙›，目前還沒有人過關。",
+ "stats": [
+  [
+   "16,000+ 台",
+   "2026 第三季全球出貨",
+   [
+    "Humanoids Daily 年度回顧",
+    "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+   ]
+  ],
+  [
+   "85%",
+   "中國廠商占第三季出貨",
+   [
+    "Humanoids Daily 年度回顧",
+    "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+   ]
+  ],
+  [
+   "低於 18%",
+   "實際進入工廠與倉庫的比例",
+   [
+    "Humanoids Daily 年度回顧",
+    "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+   ]
+  ],
+  [
+   "逾 500 倍",
+   "宇樹本益比，12/22",
+   [
+    "Humanoids Daily 年度回顧",
+    "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+   ]
+  ]
+ ],
+ "chart": {
+  "t": "2026 第三季出貨市占（%）",
+  "u": "%",
+  "rows": [
+   [
+    "智元 AgiBot",
+    28.8
+   ],
+   [
+    "宇樹 Unitree",
+    26.1
+   ],
+   [
+    "優必選 UBTECH",
+    19.8
+   ],
+   [
+    "加速進化 Booster",
+    5.3
+   ],
+   [
+    "銀河通用 Galbot",
+    5.0
+   ],
+   [
+    "其他",
+    15.0
+   ]
+  ],
+  "s": [
+   "Humanoids Daily 年度回顧",
+   "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+  ]
+ },
+ "trends": [
+  [
+   "量變大，用途«還很淺»",
+   "超過六成賣去表演、娛樂和研究。這種需求容易一次買完，不代表會持續回購。",
+   [
+    [
+     "Humanoids Daily 年度回顧",
+     "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+    ]
+   ]
+  ],
+  [
+   "工廠測試«有進展»",
+   "Atlas 在現代汽車喬治亞廠完成 98% 揀料任務，但約每 20 分鐘要人協助，速度只有產線‹一半›。",
+   [
+    [
+     "Humanoids Daily 年度回顧",
+     "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+    ]
+   ]
+  ],
+  [
+   "市場被政策«切成兩半»",
+   "美國 FCC 7 月禁止新的外國製先進機器人裝置，國會另有法案針對中國機器人。中國腿足機器人出口管制則在 ‹12/29 生效›。",
+   [
+    [
+     "Humanoids Daily 年度回顧",
+     "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+    ]
+   ]
+  ],
+  [
+   "資金狂熱與«淘汰»同時發生",
+   "Physical Intelligence 傳以 206 億美元估值募資。同一年 Cartwheel 關門、Foundation 發不出薪水、Enchanted Tools 進入清算。",
+   [
+    [
+     "Humanoids Daily 年度回顧",
+     "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+    ]
+   ]
+  ]
+ ],
+ "leaders": [
+  {
+   "n": "智元 AgiBot",
+   "tag": "中國・申請香港上市",
+   "pos": "出貨第一，Q3 市占 28.8%",
+   "plan": "累計生產 2 萬台，並在塞爾維亞設歐洲產線",
+   "watch": "市占從上半年的 43% 下滑",
+   "s": [
+    "NewMarketPitch",
+    "https://newmarketpitch.com/blogs/news/humanoid-robotics-top-startups"
+   ]
+  },
+  {
+   "n": "宇樹 Unitree",
+   "tag": "中國・2026 上市",
+   "pos": "低價策略，且已獲利",
+   "plan": "R1 雙臂版 4,290 美元起",
+   "watch": "股價高估，出口管制衝擊海外",
+   "s": [
+    "Humanoids Daily 年度回顧",
+    "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+   ]
+  },
+  {
+   "n": "優必選 UBTECH",
+   "tag": "中國・香港上市",
+   "pos": "Q3 市占由 4.4% 跳到 19.8%",
+   "plan": "柳州廠目標每 10 分鐘一台",
+   "watch": "工廠訂單能否持續",
+   "s": [
+    "Humanoids Daily 年度回顧",
+    "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+   ]
+  },
+  {
+   "n": "Tesla Optimus",
+   "tag": "美國・上市",
+   "pos": "規劃產能最大，但尚未對外交貨",
+   "plan": "10 月在 Fremont 開始早期生產",
+   "watch": "第三代還沒亮相，外部交貨看 2027 年底",
+   "s": [
+    "Humanoids Daily 年度回顧",
+    "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+   ]
+  },
+  {
+   "n": "Boston Dynamics",
+   "tag": "美國・現代汽車子公司",
+   "pos": "技術領先，客戶就是母公司",
+   "plan": "致動器由現代摩比斯量產",
+   "watch": "2027 年能否達到量產標準",
+   "s": [
+    "Humanoids Daily 年度回顧",
+    "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+   ]
+  }
+ ],
+ "rising": [
+  {
+   "n": "Figure AI",
+   "tag": "美國・未上市",
+   "pos": "累計千台 Figure 03",
+   "plan": "宣稱年產能近 4 萬台",
+   "watch": "在 30 個陌生住家，完整任務成功率 56%",
+   "s": [
+    "Humanoids Daily 年度回顧",
+    "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+   ]
+  },
+  {
+   "n": "Apptronik",
+   "tag": "美國・未上市",
+   "pos": "與賓士、GXO 合作",
+   "plan": "GXO 意向書最多 1,000 台",
+   "watch": "意向書不等於訂單",
+   "s": [
+    "Humanoids Daily 年度回顧",
+    "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+   ]
+  },
+  {
+   "n": "Agility",
+   "tag": "美國・2026 上市",
+   "pos": "物流搬運機器人 Digit",
+   "plan": "募得約 4.65 億美元",
+   "watch": "2025 年營收僅 178 萬美元，3 億訂單來自單一關係人",
+   "s": [
+    "Humanoids Daily 年度回顧",
+    "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+   ]
+  },
+  {
+   "n": "Physical Intelligence",
+   "tag": "美國・未上市",
+   "pos": "只做機器人的通用大腦",
+   "plan": "12 月推出新模型 π1",
+   "watch": "能否成為跨品牌的標準軟體",
+   "s": [
+    "Humanoids Daily 年度回顧",
+    "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+   ]
+  },
+  {
+   "n": "小鵬 XPENG",
+   "tag": "中國・上市",
+   "pos": "車廠跨入，IRON 產線已啟用",
+   "plan": "2027 年 1 月量產",
+   "watch": "汽車本業獲利壓力",
+   "s": [
+    "Humanoids Daily 年度回顧",
+    "https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "n": "行星滾柱螺桿",
+   "lv": 3,
+   "who": "GSA／Rollvis（瑞士）、新劍傳動、五洲新春",
+   "note": "最高等級仍有缺口，瑞士貨每支 1,350–2,700 美元",
+   "tw": "上銀"
+  },
+  {
+   "n": "六維力感測器",
+   "lv": 3,
+   "who": "柯力傳感、ATI、Bota",
+   "note": "中國能大量生產的只有一家",
+   "tw": ""
+  },
+  {
+   "n": "諧波減速機",
+   "lv": 2,
+   "who": "Harmonic Drive（日）、綠的諧波（中）",
+   "note": "中國價格約日本的 40–60%",
+   "tw": "盟英（盟立合資）"
+  },
+  {
+   "n": "關節致動器",
+   "lv": 2,
+   "who": "三花、拓普、舍弗勒、現代摩比斯",
+   "note": "多數 Tesla 供應關係僅為報導，未獲證實",
+   "tw": ""
+  },
+  {
+   "n": "馬達與磁鐵",
+   "lv": 2,
+   "who": "maxon、Kollmorgen",
+   "note": "每台 40 多顆伺服馬達需要稀土磁鐵，受中國管制影響",
+   "tw": ""
+  },
+  {
+   "n": "AI 大腦",
+   "lv": 2,
+   "who": "Nvidia、Physical Intelligence、Skild AI",
+   "note": "軟體能力是目前最大的差距",
+   "tw": ""
+  }
+ ],
+ "watch": [
+  "12/29：中國腿足機器人出口管制生效",
+  "1/6–1/9：CES 展出的是真的在工作，還是只會表演",
+  "1 月：小鵬 IRON 能否如期量產",
+  "出貨中工廠與倉庫的比例，何時超過三成"
+ ]
+}

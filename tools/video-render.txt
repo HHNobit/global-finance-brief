@@ -1,0 +1,25 @@
+import sys,os,subprocess
+from playwright.sync_api import sync_playwright
+W='/home/claude/vid/';prev=len(sys.argv)>1
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);g=b.new_page(viewport=dict(width=1920,height=1080));g.goto('file://'+W+'scene.html')
+    n=g.evaluate('S.length');files=[]
+    for i in range(n):
+        caps=g.evaluate(f'S[{i}].c')
+        if prev:
+            g.evaluate(f'draw({i},1.6,{len(caps)-1})');g.screenshot(path=f'{W}p{i}.jpg',type='jpeg',quality=80);continue
+        d=f'{W}f{i}';os.makedirs(d,exist_ok=True);L=[]
+        for f in range(42):
+            g.evaluate(f'draw({i},{f/26},0)');q=f'{d}/{f:03}.jpg';g.screenshot(path=q,type='jpeg',quality=92);L.append((q,1/30))
+        for k,t in enumerate(caps):
+            dur=max(3.8,1.2+len([x for x in t if x not in '«»‹›'])*.17)
+            if k==0: L.append((L[-1][0],dur-.4))
+            else:
+                g.evaluate(f'draw({i},1.6,{k})');q=f'{d}/c{k}.jpg';g.screenshot(path=q,type='jpeg',quality=92);L.append((q,dur))
+        T=sum(x[1] for x in L)
+        open(f'{d}/l.txt','w').write('ffconcat version 1.0\n'+''.join(f"file '{q}'\nduration {t:.5f}\n" for q,t in L)+f"file '{L[-1][0]}'\n")
+        subprocess.run(['ffmpeg','-v','error','-y','-safe','0','-f','concat','-i',f'{d}/l.txt','-vf',f'fps=30,format=yuv420p,trim=duration={T:.3f},fade=in:0:8,fade=out:st={T-.27:.3f}:d=0.27','-c:v','libx264','-crf','20','-preset','veryfast','-pix_fmt','yuv420p',f'{W}t{i}.mp4'],check=True);files.append(f'{W}t{i}.mp4')
+    b.close()
+if not prev:
+    open(W+'all.txt','w').write(''.join(f"file '{f}'\n" for f in files))
+    subprocess.run(['ffmpeg','-v','error','-y','-safe','0','-f','concat','-i',W+'all.txt','-c','copy','-movflags','+faststart','/home/claude/brief/media/2026-12-28.mp4'],check=True)

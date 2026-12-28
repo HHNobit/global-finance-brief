@@ -1,0 +1,250 @@
+{
+ "id": "leo",
+ "name": "低軌衛星",
+ "heat": "一家獨大，追兵卡在火箭",
+ "date": "2026/12/28 11:10",
+ "title": "Starlink 遙遙領先，追兵缺的是«火箭»",
+ "verdict": "衛星做得出來，卻送不上去。‹發射運能›成了整個產業的瓶頸，能自己發射的公司優勢還在擴大。下一個戰場是手機直連衛星。",
+ "stats": [
+  [
+   "11,164 顆",
+   "Starlink 在軌衛星，約為 Amazon Leo 的 25 倍",
+   [
+    "TechHelp",
+    "https://techhelp.ca/amazon-leo-2026-launch-shortfall-starlink/"
+   ]
+  ],
+  [
+   "1,360 萬",
+   "Starlink 消費用戶，9 月底",
+   [
+    "Wikipedia：Starlink",
+    "https://en.wikipedia.org/wiki/Starlink"
+   ]
+  ],
+  [
+   "23.7 億美元",
+   "SpaceX 連線事業 Q3 營業利益，營收 52.5 億",
+   [
+    "Wikipedia：Starlink",
+    "https://en.wikipedia.org/wiki/Starlink"
+   ]
+  ],
+  [
+   "10／20+",
+   "Amazon Leo 2026 年實際與計畫發射次數",
+   [
+    "FourWeekMBA",
+    "https://fourweekmba.com/amazon-leo-10-of-20-launches-2026-4-percent-of-starlink/"
+   ]
+  ]
+ ],
+ "chart": {
+  "t": "在軌衛星數（2026 年 10–12 月）",
+  "u": "",
+  "rows": [
+   [
+    "Starlink",
+    11164
+   ],
+   [
+    "OneWeb",
+    654
+   ],
+   [
+    "Amazon Leo",
+    452
+   ],
+   [
+    "中國 國網",
+    267
+   ],
+   [
+    "中國 千帆",
+    266
+   ]
+  ],
+  "s": [
+   "TechHelp、KeepTrack、Orbital Radar",
+   "https://keeptrack.space/top-10/10-satellite-constellations-being-built-right-now"
+  ]
+ },
+ "trends": [
+  [
+   "«發射運能»決定勝負",
+   "Amazon Leo 今年只飛了計畫的一半。11 月 15 日 Vulcan 火箭失利，一次損失 40 顆。要在 2029 年 7 月達標，每年得送上約 1,071 顆，今年只有 276 顆。",
+   [
+    [
+     "FourWeekMBA",
+     "https://fourweekmba.com/amazon-leo-10-of-20-launches-2026-4-percent-of-starlink/"
+    ],
+    [
+     "TechHelp",
+     "https://techhelp.ca/amazon-leo-2026-launch-shortfall-starlink/"
+    ]
+   ]
+  ],
+  [
+   "Starship 把差距«再拉大»",
+   "首次商業任務載了 26 顆 V3 衛星，增加的下行容量約為獵鷹九號一次發射的 10 倍。",
+   [
+    [
+     "SpaceX Q3 財報",
+     "https://s21.q4cdn.com/184289198/files/content_files/SpaceX-Reports-Third-Quarter-2026-Results.pdf"
+    ]
+   ]
+  ],
+  [
+   "«手機直連»升溫",
+   "AST 準備在美國提供間歇性服務，但 45 顆的目標‹延到 2027 年中›。SpaceX 也在取得低頻頻譜，Amazon 收購 Globalstar 後會加入戰局。",
+   [
+    [
+     "AST 財報（SEC）",
+     "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm"
+    ],
+    [
+     "Yahoo Finance",
+     "https://finance.yahoo.com/markets/stocks/article/space-stocks-rocket-lab-ast-spacemobile-on-the-move-following-earnings-operational-updates-175324457.html"
+    ]
+   ]
+  ],
+  [
+   "各國要«自己的星系»",
+   "中國兩大星系各約 267 顆，歐盟 IRIS² 擴大到 348 顆，Eutelsat 已訂 440 顆汰換衛星。這些需求比較不看價格，看的是主權。",
+   [
+    [
+     "Orbital Radar",
+     "https://orbitalradar.com/satellite-internet/guowang-qianfan"
+    ],
+    [
+     "SmallSat 2026 論文",
+     "https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=6469&context=smallsat"
+    ]
+   ]
+  ]
+ ],
+ "leaders": [
+  {
+   "n": "SpaceX",
+   "tag": "美國・2026 上市",
+   "pos": "星鏈、火箭、終端全部自製",
+   "plan": "Starship 開始載 V3 衛星，並布局手機直連",
+   "watch": "AI 事業燒錢，會不會排擠衛星投資",
+   "s": [
+    "SpaceX Q3 財報",
+    "https://s21.q4cdn.com/184289198/files/content_files/SpaceX-Reports-Third-Quarter-2026-Results.pdf"
+   ]
+  },
+  {
+   "n": "Amazon Leo",
+   "tag": "美國・上市（母公司）",
+   "pos": "452 顆在軌，準備商轉",
+   "plan": "向多家火箭公司買發射，也用對手的獵鷹九號",
+   "watch": "能否趕上 2029/7/30 的執照期限",
+   "s": [
+    "FourWeekMBA",
+    "https://fourweekmba.com/amazon-leo-10-of-20-launches-2026-4-percent-of-starlink/"
+   ]
+  },
+  {
+   "n": "Eutelsat OneWeb",
+   "tag": "法國・上市",
+   "pos": "654 顆第一代，主攻企業與政府",
+   "plan": "訂購新衛星汰換，配合歐盟 IRIS²",
+   "watch": "財務負擔重",
+   "s": [
+    "KeepTrack",
+    "https://keeptrack.space/top-10/10-satellite-constellations-being-built-right-now"
+   ]
+  },
+  {
+   "n": "中國星網／垣信",
+   "tag": "中國・國有背景",
+   "pos": "國網與千帆兩大星系",
+   "plan": "千帆已取得巴西許可，往海外賣",
+   "watch": "發射速度與衛星故障率",
+   "s": [
+    "Orbital Radar",
+    "https://orbitalradar.com/satellite-internet/guowang-qianfan"
+   ]
+  }
+ ],
+ "rising": [
+  {
+   "n": "AST SpaceMobile",
+   "tag": "美國・上市",
+   "pos": "一般手機直接連衛星",
+   "plan": "日本政府資助 10 億美元，並宣布自研火箭",
+   "watch": "進度多次延後",
+   "s": [
+    "AST 財報（SEC）",
+    "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm"
+   ]
+  },
+  {
+   "n": "Rocket Lab",
+   "tag": "美國・上市",
+   "pos": "小型火箭發射，也做衛星零件",
+   "plan": "Q3 營收 2.68 億美元創新高，在手訂單 35.7 億",
+   "watch": "中型火箭 Neutron 延到 2027 年",
+   "s": [
+    "Yahoo Finance",
+    "https://sg.finance.yahoo.com/news/space-stocks-rocket-lab-ast-spacemobile-on-the-move-following-earnings-operational-updates-175324457.html"
+   ]
+  },
+  {
+   "n": "Relativity Space",
+   "tag": "美國・未上市",
+   "pos": "可重複使用火箭 Terran R",
+   "plan": "12 月與 Amazon Leo 簽下 70 多次發射",
+   "watch": "火箭還沒證明能穩定飛行（AI 判斷）",
+   "s": [
+    "The Optimist",
+    "https://theoptimist.news/mark-juncosa-starlink/"
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "n": "火箭發射",
+   "lv": 3,
+   "who": "SpaceX、Arianespace、ULA、Blue Origin",
+   "note": "全產業最缺，失敗一次就延後數月",
+   "tw": ""
+  },
+  {
+   "n": "衛星製造",
+   "lv": 1,
+   "who": "SpaceX、Amazon、Airbus、AST",
+   "note": "大廠多自製，外包空間有限",
+   "tw": ""
+  },
+  {
+   "n": "衛星零組件",
+   "lv": 2,
+   "who": "衛星用 HDI 電路板、太陽能電池、射頻元件",
+   "note": "星系擴張直接帶動用量",
+   "tw": "華通（衛星板）、元晶（電池片）；SpaceX 未公開證實"
+  },
+  {
+   "n": "地面終端",
+   "lv": 1,
+   "who": "SpaceX、Amazon 自有品牌",
+   "note": "終端降價壓力大",
+   "tw": "啟碁等網通廠"
+  },
+  {
+   "n": "頻譜與電信合作",
+   "lv": 2,
+   "who": "AT&T、NTT Docomo Business",
+   "note": "手機直連要有頻譜與電信商",
+   "tw": "中華電信（OneWeb）、遠傳（Amazon Leo，最快 2027）"
+  }
+ ],
+ "watch": [
+  "Amazon Leo 正式商轉時間，以及 New Glenn 首次載運",
+  "Starship 載運 V3 衛星的頻率",
+  "Neutron 首飛是否再延",
+  "台灣衛星題材股：多數公司衛星營收占比仍低，看實際營收"
+ ]
+}
