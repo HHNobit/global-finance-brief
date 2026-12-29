@@ -1,0 +1,824 @@
+{
+ "date": "2026-12-29",
+ "wd": "週二",
+ "made": "2026/12/29 15:47",
+ "lead": "美中晶片法倒數三天，北京揚言反制；荷莫茲«再有兩艘油輪遇襲»",
+ "sum": "美軍空襲古巴、智利重審銅礦協議，拉美風險一起升高。韓股漲 1.93%、日經站回六萬點，美債殖利率升到 ‹5.06%›。接下來看北京的反制內容，以及 «1 月 10 日»的稀土期限。",
+ "items": [
+  {
+   "id": "chip-law",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/28–29",
+   "title": "美國晶片出口法剩三天生效，北京揚言「堅決反制」",
+   "fact": "川普確認不簽署，法案預定 «1 月 1 日»前後成為法律。中國外交部說會採取堅決反制，但‹沒有公布具體措施›。輝達週一開盤市值一度少掉約 750 億美元，29 日亞洲晶片股反彈。",
+   "src": [
+    {
+     "n": "Chip Dispatch",
+     "u": "https://chipdispatch.com/articles/trump-advances-chip-bill-as-pentagon-removes-cxmt-from-1260h-list"
+    },
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    },
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/"
+    }
+   ],
+   "dir": "持續",
+   "trend": "市場先把利空消化了一部分，下一步看«北京的反制內容»。中美休兵雖延到明年 7 月 10 日，美方認為出口管制不在休兵範圍內，雙方認知不同。",
+   "ind": [
+    "-GPU 與 AI 晶片",
+    "-高頻寬記憶體",
+    "+中國本土晶片"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "oil",
+   "cat": "資源",
+   "reg": "中東",
+   "star": 3,
+   "when": "12/28–29",
+   "title": "荷莫茲再有兩艘油輪遇襲，布蘭特回到 90 美元上方",
+   "fact": "英國海事機構說，週一兩艘油輪在阿曼附近遭擊中；伊朗則說‹制裁與封鎖不解除就不談›。布蘭特 29 日下午報 «90.89 美元»。美國戰備儲油降到 2.557 億桶，是 ‹1982 年有紀錄以來最低›。",
+   "src": [
+    {
+     "n": "路透／AOL",
+     "u": "https://www.aol.com/articles/oil-edges-hormuz-attacks-stoke-014404000.html"
+    },
+    {
+     "n": "Eastern Herald",
+     "u": "https://easternherald.com/market/oil-prices-today-brent-90-us-iran-talks-hormuz-attacks/"
+    },
+    {
+     "n": "Nasdaq",
+     "u": "https://www.nasdaq.com/articles/oil-holds-steady-amid-ongoing-tanker-attacks-middle-east"
+    },
+    {
+     "n": "路透／Business Recorder",
+     "u": "https://www.brecorder.com/news/40455779/oil-edges-up-as-hormuz-attacks-stoke-supply-concern"
+    }
+   ],
+   "dir": "僵持",
+   "trend": "供應風險重新推升油價，但 2027 年過剩預期仍壓著上檔。戰備儲油見底，代表美國下次能«釋出平抑油價的空間變小»。",
+   "ind": [
+    "-航空與海運",
+    "~塑化",
+    "+美國油氣出口"
+   ],
+   "tags": []
+  },
+  {
+   "id": "cuba",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/28",
+   "title": "美軍空襲哈瓦那，古巴宣布與美國斷交",
+   "fact": "目標是哈瓦那的軍事設施與海軍造船廠，古巴說有一人受傷，並要求美國外交官離境。拉美立場分裂：巴西、墨西哥‹譴責›，阿根廷、哥倫比亞«支持»。美股早盤跌幅在收盤前縮小。",
+   "src": [
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    },
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
+    },
+    {
+     "n": "路透／AsiaOne",
+     "u": "https://www.asiaone.com/money/world-stocks-under-pressure-dollar-gains-after-us-strike-cuba"
+    },
+    {
+     "n": "Rio Times",
+     "u": "https://www.riotimesonline.com/latin-american-pulse-for-tuesday-december-29-2026/"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "市場先當成單次行動看待。真正的變數是«佛羅里達海峽»，這條水道每月約有 2,000 到 2,500 趟商船通過。",
+   "ind": [
+    "-航空與郵輪",
+    "~加勒比海航運",
+    "+國防工業"
+   ],
+   "tags": []
+  },
+  {
+   "id": "cxmt",
+   "cat": "產業",
+   "reg": "中俄",
+   "star": 3,
+   "when": "12/28",
+   "title": "五角大廈把長鑫存儲移出中國軍方企業清單，美光下跌",
+   "fact": "移除依據是美國上訴法院 8 月的判決，公告預定 29 日刊登。美光盤中最多‹跌 5.8%›。商務部的出口管制«仍然有效»，五角大廈也保留重新列入的權利。",
+   "src": [
+    {
+     "n": "Chip Dispatch",
+     "u": "https://chipdispatch.com/articles/trump-advances-chip-bill-as-pentagon-removes-cxmt-from-1260h-list"
+    },
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    }
+   ],
+   "dir": "轉折",
+   "trend": "實際鬆綁有限，但市場擔心‹中國記憶體擴大供給›。2027 年 12 月起，另有法律限制部分聯邦採購使用長鑫晶片。",
+   "ind": [
+    "-美韓記憶體",
+    "+中國記憶體",
+    "~模組與通路"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "rare-earth",
+   "cat": "資源",
+   "reg": "中俄",
+   "star": 3,
+   "when": "12/23–29",
+   "title": "中國訂出稀土違規罰則，全國用同一把尺",
+   "fact": "工信部新標準 12 月 23 日上路，涵蓋«六類»違規，超額生產與流向申報不實都會依程度開罰。美國稀土股 28 日上漲，USA Rare Earth 盤前‹一度漲 9%›。",
+   "src": [
+    {
+     "n": "EMSNow",
+     "u": "https://www.emsnow.com/china-retaliates-against-us-chip-curbs/"
+    },
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    },
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "北京從管出口進一步管到產量與流向，«控制力更強»。中美休兵已延長，但暫緩擴大管制的公告仍寫 ‹1 月 10 日›到期；是否如期續延，會透露北京的態度。",
+   "ind": [
+    "+非中國稀土礦商",
+    "-馬達與磁材用戶",
+    "~電動車與風電"
+   ],
+   "tags": []
+  },
+  {
+   "id": "robot-export",
+   "cat": "政策",
+   "reg": "中俄",
+   "star": 3,
+   "when": "12/29",
+   "title": "中國腿足機器人出口管制今天上路：要許可，不是禁運",
+   "fact": "超過載重、速度或跳躍等門檻的整機與關節，出口前須申請許可，商務部最長審 «45 個工作天»。優必選稱人形整機硬體不在範圍內，宇樹‹仍在評估影響›。",
+   "src": [
+    {
+     "n": "Humanrobots",
+     "u": "https://www.humanrobots.si/china-robot-export-controls-humanoid-buyers/"
+    },
+    {
+     "n": "ComplianceHub",
+     "u": "https://compliancehub.wiki/chinas-new-humanoid-robot-export-controls-mirror-us-restrictions-compliance/"
+    }
+   ],
+   "dir": "轉折",
+   "trend": "輕型機種影響可能較小，«高負載與戶外機種»首當其衝。交期與文件成本會增加，海外買家會更想找第二來源。",
+   "ind": [
+    "-中國高階機器人出口",
+    "+日歐關節與減速機",
+    "~研究單位與系統整合商"
+   ],
+   "tags": [
+    "機器人"
+   ]
+  },
+  {
+   "id": "kospi",
+   "cat": "產業",
+   "reg": "日韓",
+   "star": 3,
+   "when": "12/29",
+   "title": "韓股反彈 1.93%，站回 5,200 點",
+   "fact": "KOSPI 收 5,238 點，三星漲 1.34%、SK 海力士«漲 2.03%»。韓亞證券統計，今年指數漲跌有‹七成以上›來自這兩檔；指數仍遠低於 6 月 22 日的 9,114 點。",
+   "src": [
+    {
+     "n": "HK MoneyClub",
+     "u": "https://www.hkmoneyclub.com/en/2026/12/29/kospi-jumps-nearly-2-nikkei-225-reclaims-60000-mark-sk-hynix-and-kioxia-rise-about-2/"
+    },
+    {
+     "n": "首爾經濟日報",
+     "u": "https://en.sedaily.com/market/2026/12/29/samsung-sk-hynix-drive-70-percent-of-kospis-swings-in-2026"
+    }
+   ],
+   "dir": "震盪",
+   "trend": "反彈靠美國晶片股止跌與記憶體買盤回流，但‹集中度太高›，兩檔一動，整個指數就跟著動。明天是韓股今年最後交易日，量能偏低。",
+   "ind": [
+    "+記憶體",
+    "~半導體設備",
+    "~韓股指數型基金"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "los-bronces",
+   "cat": "資源",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/28–29",
+   "title": "智利要重審 Codelco 與英美資源的 50 億美元銅礦協議",
+   "fact": "起因是 Los Bronces 礦場外洩，影響流經聖地牙哥的馬波喬河，礦場停工到 «1 月 15 日»。上海期銅週一早盤漲 1.2% 到每噸 93,140 元人民幣；上期所庫存上週‹減少逾半›，只剩 19,493 噸。",
+   "src": [
+    {
+     "n": "MINING.COM",
+     "u": "https://www.mining.com/web/chile-to-review-anglo-codelco-copper-deal-after-mine-spills/"
+    },
+    {
+     "n": "Miningmx",
+     "u": "http://www.miningmx.com/2026-12-28-chile-to-review-anglo-codelco-copper-mine-pact/"
+    },
+    {
+     "n": "路透／Business Recorder",
+     "u": "https://www.brecorder.com/news/40455727/shanghai-copper-gains"
+    },
+    {
+     "n": "Rio Times",
+     "u": "https://www.riotimesonline.com/codelco-specialists-join-los-bronces-oversight-chile/"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "事件從停工擴大到«合作案能否照原計畫走»。中國銅庫存偏低，礦山若延後復工，現貨會更緊。",
+   "ind": [
+    "+其他銅礦商",
+    "~電線電纜",
+    "~PCB 與銅箔"
+   ],
+   "tags": []
+  },
+  {
+   "id": "cn-ai-law",
+   "cat": "政策",
+   "reg": "中俄",
+   "star": 3,
+   "when": "12/28",
+   "title": "中國首部 AI 專法草案送審，共 81 條",
+   "fact": "草案 28 日送全國人大常委會«初次審議»，內容包含安全事故的責任歸屬，以及對「關鍵 AI 系統」的特別規範。報導指出，‹草案全文還沒公開›。",
+   "src": [
+    {
+     "n": "RIO Rundown",
+     "u": "https://riorundown.substack.com/p/ai-news-dec-28-2026-ai-regulation"
+    },
+    {
+     "n": "Resultsense",
+     "u": "https://www.resultsense.com/news/2026-12-28-china-draft-ai-law-first-reading/"
+    },
+    {
+     "n": "The Outpost",
+     "u": "https://theoutpost.ai/news-story/china-starts-work-on-a-single-ai-law-but-won-t-show-the-text-38280/"
+    }
+   ],
+   "dir": "轉折",
+   "trend": "中國的 AI 規範從零散辦法走向«單一專法»。初審後通常還要再審，短期影響有限，重點是哪些系統會被列為關鍵。",
+   "ind": [
+    "~中國 AI 平台",
+    "+資安與合規服務",
+    "-小型模型開發商"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "eu-gas",
+   "cat": "資源",
+   "reg": "歐盟",
+   "star": 3,
+   "when": "12/26–28",
+   "title": "歐盟元旦起停買俄國液化天然氣，儲氣率只剩 55%",
+   "fact": "歐盟儲氣率 12 月 22 日為 54.95%，是‹同期最低紀錄›；荷蘭 TTF 仍跌到每千度約 «64.75 歐元»。俄國副總理諾瓦克稱，歐盟將少掉 250 到 300 億立方公尺天然氣。",
+   "src": [
+    {
+     "n": "The Private Banker",
+     "u": "https://leprivatebanker.com/2026/12/26/eu-gas-storage-slips-to-54-95-a-record-low-for-late-december-even-as-dutch-ttf-falls-to-e64-75-on-a-sixth-weekly-loss/"
+    },
+    {
+     "n": "塔斯社（俄國官媒）",
+     "u": "https://tass.com/economy/2242233"
+    }
+   ],
+   "dir": "僵持",
+   "trend": "價格在跌、庫存也在跌，代表市場押注«進口貨源不斷»。一旦寒流或荷莫茲再出事，‹緩衝很有限›。",
+   "ind": [
+    "-歐洲化工與鋼鐵",
+    "+美國 LNG 出口",
+    "~歐洲公用事業"
+   ],
+   "tags": []
+  },
+  {
+   "id": "us-stocks",
+   "cat": "總經",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/28–29",
+   "title": "美股小跌收盤，十年期公債殖利率升到 5.06%",
+   "fact": "標普 500 跌 0.16%，道瓊跌 0.11%。700 億美元五年期公債標售，投標倍數 ‹2.26›，是 9 月以來最低。29 日亞洲盤十年期殖利率再升到 «5.06%»。",
+   "src": [
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
+    },
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    },
+    {
+     "n": "盛寶銀行",
+     "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-29-december-2026-29122026"
+    },
+    {
+     "n": "彭博／SWI",
+     "u": "https://www.swissinfo.ch/eng/stocks-advance-on-tech;-treasuries-and-dollar-slip:-markets-wrap/92608019"
+    }
+   ],
+   "dir": "震盪",
+   "trend": "公債需求偏弱，殖利率在 5% 以上會‹壓縮高估值股票›。今晚七年期標售與週四凌晨的聯準會紀錄，是下兩個關卡。",
+   "ind": [
+    "-高估值科技股",
+    "-房地產",
+    "+銀行"
+   ],
+   "tags": []
+  },
+  {
+   "id": "nikkei",
+   "cat": "總經",
+   "reg": "日韓",
+   "star": 2,
+   "when": "12/29",
+   "title": "日經站回六萬點，晶片與航運股領漲",
+   "fact": "日經 225 收 60,756 點，«漲 1.35%»。鎧俠漲 1.92%，軟銀漲 0.97%。不過日本十年期公債殖利率也升到 ‹2.77%›。",
+   "src": [
+    {
+     "n": "HK MoneyClub",
+     "u": "https://www.hkmoneyclub.com/en/2026/12/29/kospi-jumps-nearly-2-nikkei-225-reclaims-60000-mark-sk-hynix-and-kioxia-rise-about-2/"
+    },
+    {
+     "n": "彭博／SWI",
+     "u": "https://www.swissinfo.ch/eng/stocks-advance-on-tech;-treasuries-and-dollar-slip:-markets-wrap/92608019"
+    }
+   ],
+   "dir": "震盪",
+   "trend": "前一天的晶片賣壓暫時解除。弱日圓短期對出口股有利，但再貶會推高進口物價，也讓«日銀明年第一季再緊縮»的討論升溫。",
+   "ind": [
+    "+半導體設備",
+    "+航運",
+    "-高負債企業"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "yen",
+   "cat": "總經",
+   "reg": "日韓",
+   "star": 2,
+   "when": "12/28–29",
+   "title": "日圓貶到 162.91，創 7 月以來最弱",
+   "fact": "美元兌日圓週一升到 ‹162.91›，接近今年美日聯手干預時的價位，29 日亞洲盤約 162.68。美元指數今年累計漲約 «8.2%»。",
+   "src": [
+    {
+     "n": "盛寶銀行",
+     "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-29-december-2026-29122026"
+    },
+    {
+     "n": "彭博／SWI",
+     "u": "https://www.swissinfo.ch/eng/stocks-advance-on-tech;-treasuries-and-dollar-slip:-markets-wrap/92608019"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "聯準會與日銀都在升息，利差仍大，日圓很難自己止貶。年底交易清淡，«官方干預»若出現，波動會放大。",
+   "ind": [
+    "+日本出口商",
+    "-日本能源與食品進口",
+    "~以日圓融資的部位"
+   ],
+   "tags": []
+  },
+  {
+   "id": "cn-tariff",
+   "cat": "政策",
+   "reg": "中俄",
+   "star": 2,
+   "when": "12/28–29",
+   "title": "中國明年調降 936 項商品進口關稅",
+   "fact": "«1 月 1 日»起適用低於最惠國的暫定稅率，包含燃料電池氣體擴散層、含鈮合金與部分醫療產品。‹液晶玻璃基板›等項目則取消優惠，恢復原稅率。鈉離子電池另設新稅號。",
+   "src": [
+    {
+     "n": "Malay Mail／新華社",
+     "u": "https://www.malaymail.com/news/money/2026/12/29/china-rings-in-2027-with-lower-import-tariffs-on-hundreds-of-goods/248805"
+    },
+    {
+     "n": "盛寶銀行",
+     "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-29-december-2026-29122026"
+    }
+   ],
+   "dir": "轉折",
+   "trend": "降稅集中在中國還需要進口的材料，恢復課稅的項目則可能是本土已能供應。«鈉離子電池»單獨列號，方便日後統計與管理。",
+   "ind": [
+    "+燃料電池材料",
+    "+醫療器材",
+    "-海外玻璃基板廠"
+   ],
+   "tags": []
+  },
+  {
+   "id": "us-trade",
+   "cat": "總經",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/28",
+   "title": "美國 11 月商品貿易逆差擴大到 1,627 億美元",
+   "fact": "出口減少、進口增加，逆差‹比市場預期更大›。達拉斯聯準銀行 12 月製造業指數也降到 ‹−1.9›，是 4 月以來首次轉負，但生產與新訂單反而改善。",
+   "src": [
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
+    },
+    {
+     "n": "盛寶銀行",
+     "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-29-december-2026-29122026"
+    }
+   ],
+   "dir": "轉折",
+   "trend": "逆差擴大會拖累第四季成長估計，也可能讓«關稅議題»再度升溫。製造業訊號好壞參半，還不能說是衰退。",
+   "ind": [
+    "-美國出口商",
+    "~航運與倉儲",
+    "~電子代工"
+   ],
+   "tags": []
+  },
+  {
+   "id": "stoxx",
+   "cat": "產業",
+   "reg": "歐盟",
+   "star": 2,
+   "when": "12/28",
+   "title": "歐股逆勢走高，STOXX 600 創六週新高",
+   "fact": "STOXX 600 漲 0.4% 至 661.52 點，«連七漲»。艾司摩爾漲約 2%；萊茵金屬漲 3.2%，因芬蘭通報疑似俄羅斯軍機侵犯領空。英國休市，成交清淡。",
+   "src": [
+    {
+     "n": "路透／AOL",
+     "u": "https://www.aol.com/articles/european-shares-muted-energy-gains-082649000.html"
+    },
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
+    },
+    {
+     "n": "盛寶銀行",
+     "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-29-december-2026-29122026"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "歐洲設備股沒有跟著美國晶片股下跌，但‹量太小›，要等年後才能確認。艾司摩爾對中國的曝險仍是風險。",
+   "ind": [
+    "+半導體設備",
+    "+國防工業",
+    "~載板與封裝"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "goldman-ai",
+   "cat": "產業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/28",
+   "title": "高盛估 AI 支出 2027 年底達年化 1.4 兆美元",
+   "fact": "高盛預期明年再增加約 «5,000 億美元»，企業投資成長超過 6%。同時，資料中心在美國各地遇到的‹政治反對›正在增加。",
+   "src": [
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "錢不是瓶頸，«用電、土地與地方同意»才是。支出越集中，市場越會追問什麼時候回收。",
+   "ind": [
+    "+伺服器與散熱",
+    "+電網設備",
+    "-用電大戶"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "gold",
+   "cat": "資源",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/28–29",
+   "title": "金價跌破 3,600 美元後小幅回升",
+   "fact": "現貨金週一最低到 3,581.74 美元，29 日亞洲盤回到約 «3,615 美元»。今年仍‹跌逾 17%›，可能是 2013 年以來最差的一年。",
+   "src": [
+    {
+     "n": "盛寶銀行",
+     "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-29-december-2026-29122026"
+    },
+    {
+     "n": "彭博／SWI",
+     "u": "https://www.swissinfo.ch/eng/stocks-advance-on-tech;-treasuries-and-dollar-slip:-markets-wrap/92608019"
+    },
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
+    },
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    }
+   ],
+   "dir": "震盪",
+   "trend": "地緣風險升高，黃金反彈卻有限，代表«美元與利率»仍是主導因素。",
+   "ind": [
+    "-金礦商",
+    "-白銀",
+    "+美元資產"
+   ],
+   "tags": []
+  },
+  {
+   "id": "tsmc-price",
+   "cat": "企業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/28",
+   "title": "市場傳台積電明年先進製程漲價 5% 到 10%",
+   "fact": "幅度依製程與訂單量而定，台積電‹不予評論›，也沒有官方確認。同一份報告稱產能利用率約 «97%»。",
+   "src": [
+    {
+     "n": "456X Research",
+     "u": "https://456xresearch.substack.com/p/tsmc-said-to-lift-2027-prices-5-10"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "若屬實，代表先進製程«仍是賣方市場»，海外設廠成本可望部分轉嫁。目前只能當市場傳聞看待。",
+   "ind": [
+    "-GPU 與手機晶片商",
+    "+先進製程代工",
+    "~晶圓代工二線廠"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "unitedhealth",
+   "cat": "企業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/22–28",
+   "title": "聯合健康加價搶親，出價每股 28 美元買 Surgery Partners",
+   "fact": "現金出價最高可到 «30 美元»，高於 HealthSpan 已簽約的 25 美元。Surgery Partners 特別委員會認為，這項提案‹合理可能›成為更優方案。",
+   "src": [
+    {
+     "n": "SecWatch 8-K 摘要",
+     "u": "https://secwatch.observer/daily/2026-12-28"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "大型保險集團繼續往«門診手術»延伸。原交易的股東會訂在 1 月 25 日，在那之前可能還有加價，反壟斷審查則是主要變數。",
+   "ind": [
+    "+門診手術中心",
+    "-獨立醫院",
+    "~醫療保險"
+   ],
+   "tags": []
+  }
+ ],
+ "market": [
+  {
+   "n": "道瓊",
+   "v": "約 50,480",
+   "c": "−0.11%",
+   "t": "12/28 收盤",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
+  },
+  {
+   "n": "標普 500",
+   "v": "7,419",
+   "c": "−0.16%",
+   "t": "12/28 收盤",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
+  },
+  {
+   "n": "那斯達克 100",
+   "v": "27,925",
+   "c": "−0.28%",
+   "t": "12/28 收盤",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
+  },
+  {
+   "n": "STOXX 600",
+   "v": "661.52",
+   "c": "+0.4%",
+   "t": "12/28",
+   "u": "https://www.aol.com/articles/european-shares-muted-energy-gains-082649000.html"
+  },
+  {
+   "n": "日經 225",
+   "v": "60,756",
+   "c": "+1.35%",
+   "t": "12/29 收盤",
+   "u": "https://www.hkmoneyclub.com/en/2026/12/29/kospi-jumps-nearly-2-nikkei-225-reclaims-60000-mark-sk-hynix-and-kioxia-rise-about-2/"
+  },
+  {
+   "n": "KOSPI",
+   "v": "5,238",
+   "c": "+1.93%",
+   "t": "12/29 收盤",
+   "u": "https://www.hkmoneyclub.com/en/2026/12/29/kospi-jumps-nearly-2-nikkei-225-reclaims-60000-mark-sk-hynix-and-kioxia-rise-about-2/"
+  },
+  {
+   "n": "布蘭特原油",
+   "v": "90.89",
+   "c": "+0.8%",
+   "t": "12/29 15:24，美元",
+   "u": "https://www.aol.com/articles/oil-edges-hormuz-attacks-stoke-014404000.html"
+  },
+  {
+   "n": "WTI 原油",
+   "v": "80.81",
+   "c": "+1.16%",
+   "t": "12/29 15:24，美元",
+   "u": "https://www.aol.com/articles/oil-edges-hormuz-attacks-stoke-014404000.html"
+  },
+  {
+   "n": "黃金",
+   "v": "3,615.54",
+   "c": "+0.6%",
+   "t": "12/29 約 12:10，美元",
+   "u": "https://www.swissinfo.ch/eng/stocks-advance-on-tech;-treasuries-and-dollar-slip:-markets-wrap/92608019"
+  },
+  {
+   "n": "紐約期銅",
+   "v": "5.48",
+   "c": "−0.57%",
+   "t": "12/28 美股收盤時段，美元／磅",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
+  },
+  {
+   "n": "歐洲天然氣",
+   "v": "64.75",
+   "c": "連六週下跌",
+   "t": "12/26 報導，歐元",
+   "u": "https://leprivatebanker.com/2026/12/26/eu-gas-storage-slips-to-54-95-a-record-low-for-late-december-even-as-dutch-ttf-falls-to-e64-75-on-a-sixth-weekly-loss/"
+  },
+  {
+   "n": "美元／日圓",
+   "v": "162.68",
+   "c": "持平",
+   "t": "12/29 約 12:10",
+   "u": "https://www.swissinfo.ch/eng/stocks-advance-on-tech;-treasuries-and-dollar-slip:-markets-wrap/92608019"
+  },
+  {
+   "n": "歐元／美元",
+   "v": "1.0668",
+   "c": "持平",
+   "t": "12/29 約 12:10",
+   "u": "https://www.swissinfo.ch/eng/stocks-advance-on-tech;-treasuries-and-dollar-slip:-markets-wrap/92608019"
+  },
+  {
+   "n": "美國十年期殖利率",
+   "v": "5.06%",
+   "c": "+4 個基點",
+   "t": "12/29 約 12:10",
+   "u": "https://www.swissinfo.ch/eng/stocks-advance-on-tech;-treasuries-and-dollar-slip:-markets-wrap/92608019"
+  }
+ ],
+ "profit": [],
+ "cal": [
+  [
+   "12/29",
+   "二",
+   "",
+   "中國腿足機器人出口管制生效",
+   1
+  ],
+  [
+   "12/29",
+   "二",
+   "22:00",
+   "美國 20 大城市房價",
+   0
+  ],
+  [
+   "12/29",
+   "二",
+   "",
+   "美國標售 700 億美元七年期公債",
+   0
+  ],
+  [
+   "12/30",
+   "三",
+   "22:45",
+   "芝加哥採購經理人指數；日韓股市今年最後交易日",
+   0
+  ],
+  [
+   "12/31",
+   "四",
+   "03:00",
+   "聯準會 12 月會議紀錄",
+   1
+  ],
+  [
+   "12/31",
+   "四",
+   "21:30",
+   "美國每週初領失業救濟金",
+   0
+  ],
+  [
+   "1/1",
+   "五",
+   "",
+   "美國晶片法成為法律；美股休市",
+   1
+  ],
+  [
+   "1/1",
+   "五",
+   "",
+   "歐盟停止進口俄國液化天然氣",
+   1
+  ],
+  [
+   "1/5",
+   "二",
+   "11:00",
+   "三星 CES 發表會",
+   0
+  ],
+  [
+   "1/5",
+   "二",
+   "23:00",
+   "美國 ISM 製造業指數、職缺數",
+   0
+  ],
+  [
+   "1/6",
+   "三",
+   "",
+   "歐元區通膨",
+   0
+  ],
+  [
+   "1/6",
+   "三",
+   "",
+   "CES 開展（至 1/9）",
+   0
+  ],
+  [
+   "1/8",
+   "五",
+   "21:30",
+   "美國 12 月就業報告",
+   1
+  ],
+  [
+   "1/10",
+   "日",
+   "",
+   "中國暫緩稀土擴大管制，公告所載到期日（續延公告未發布）",
+   1
+  ]
+ ],
+ "hot_min": 3,
+ "gaps": [
+  "這一期在下午重新更新。台股資料仍以 12/28 收盤為準；這次開不了證交所與兩個指標網站，今天的收盤沒有補上，也沒有重新核對。",
+  "台股均線、RSI、KD：台積電、華城、華通、上銀已更新到 12/28；世芯、奇鋐、元晶仍是 12/24，啟碁仍是 12/21。",
+  "台股法人買賣超仍以 12/24 為主；估值這次只重新查了台積電，其他各檔沿用早上的數字。",
+  "台股 12/28 價量：台積電、世芯、奇鋐、華城、元晶、上銀取自證交所；華通、啟碁取自 FinLab，尚未與證交所核對當天數字。",
+  "晶片法生效日，多數報導寫 1 月 1 日，Yahoo Finance 寫 1 月 2 日。",
+  "道瓊 12/28 收盤有 50,482 與 50,487 兩種數字，因此只列約數。紐約期銅仍是 12/28 的數字。",
+  "低軌衛星在過去 24 小時沒有查到重大新消息；歐盟的企業新聞也偏少。",
+  "Nvidia 以 129.3 億美元收購 Hugging Face 的消息，宣布時間有 9 月與 12 月底兩種說法，因此沒有收錄。",
+  "台積電漲價與聯合健康出價各只有一個來源，且都不是官方文件原文。"
+ ]
+}
