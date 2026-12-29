@@ -1,0 +1,668 @@
+{
+ "date": "2026-12-30",
+ "wd": "週三",
+ "made": "2026/12/30 06:49",
+ "lead": "美債殖利率升到 5.07%，美股連兩天收低；«美光再跌約 4.8%»",
+ "sum": "荷莫茲襲擊未止，布蘭特仍跌回 89.37 美元，金價也跌 ‹1.42%›。SpaceX 申請月球衛星網，馬斯克否認輝達給特別價。接下來看«週四凌晨»的聯準會紀錄，以及中國對晶片法的反制。",
+ "items": [
+  {
+   "id": "us-stocks",
+   "cat": "總經",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/29",
+   "title": "美股連兩天收低，十年期公債殖利率升到 5.07%",
+   "fact": "標普 500 跌 0.34%，那斯達克跌 ‹0.61%›，道瓊小跌 0.05%。能源股逆勢漲 1.35%，通訊與科技股較弱。標普 500 的 50 日均線也跌破 200 日均線，是 2025 年 4 月以來首次。",
+   "src": [
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+    },
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    }
+   ],
+   "dir": "震盪",
+   "trend": "殖利率站上 5% 後，«資金成本»成了科技股的主要壓力。年底量少，均線交叉只反映過去走勢，不能單獨當成轉空的證據。",
+   "ind": [
+    "-高估值科技股",
+    "-房地產",
+    "+能源"
+   ],
+   "tags": []
+  },
+  {
+   "id": "micron",
+   "cat": "產業",
+   "reg": "中俄",
+   "star": 3,
+   "when": "12/29",
+   "title": "美光再跌約 4.8%，市場擔心長鑫存儲搶市",
+   "fact": "五角大廈把長鑫存儲移出中國軍方企業清單後，記憶體股在美股時段續跌：美光收盤跌 ‹約 4.8%›，SK 海力士盤中跌逾 3%，Sandisk 盤中跌逾 1%。",
+   "src": [
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+    }
+   ],
+   "dir": "降溫",
+   "trend": "股價先反映«中國供給增加»的預期，但長鑫仍受商務部出口管制，擴產速度未必跟得上想像。接下來要看合約價是否真的鬆動。",
+   "ind": [
+    "-美韓記憶體",
+    "+中國記憶體",
+    "~模組與通路"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "oil",
+   "cat": "資源",
+   "reg": "中東",
+   "star": 3,
+   "when": "12/29",
+   "title": "荷莫茲襲擊未止，布蘭特仍跌回 89.37 美元",
+   "fact": "布蘭特二月期貨收 «89.37 美元»，跌 0.87%；WTI 收 78.93 美元，跌 1.2%。美方說擊毀一艘企圖布雷的無人艇，伊朗則重申‹不解除制裁與封鎖就不談›。",
+   "src": [
+    {
+     "n": "The Circuitry",
+     "u": "https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t"
+    },
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+    }
+   ],
+   "dir": "僵持",
+   "trend": "中東原油出貨仍順，投資人也在押«外交突破»的可能，所以襲擊消息推不動油價。一旦實際流量下降，這個假設就會被推翻。",
+   "ind": [
+    "+航空與海運",
+    "~塑化",
+    "-產油商"
+   ],
+   "tags": []
+  },
+  {
+   "id": "chip-law",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/29",
+   "title": "美國晶片出口法倒數，市場改盯中國怎麼還手",
+   "fact": "法案將限制中國企業遠端使用海外資料中心的先進 AI 晶片，並收緊製造設備出口。中國商務部已表示會採取反制，‹具體內容仍未公布›。",
+   "src": [
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+     "n": "IBTimes UK",
+     "u": "https://www.ibtimes.co.uk/china-retaliation-us-ai-chip-export-bill-1841006"
+    }
+   ],
+   "dir": "持續",
+   "trend": "市場人士認為，關鍵不在法案本身，而在«中國的回應»，尤其是稀土、連接器與資料中心硬體。執行細節由總統決定，寬嚴仍有空間。",
+   "ind": [
+    "-GPU 與 AI 晶片",
+    "-晶片製造設備",
+    "~稀土與連接器"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "musk-nvidia",
+   "cat": "企業",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/29",
+   "title": "馬斯克否認輝達給 SpaceX 特別價",
+   "fact": "紐約時報上週報導，SpaceX 明年可能花約 «2,500 億美元»買輝達晶片，並享有折扣與優先供貨。馬斯克 29 日回應，‹據他所知價格和別人一樣›，並說正與輝達開發用於 Starmind 的版本。",
+   "src": [
+    {
+     "n": "Proactive／Yahoo Finance",
+     "u": "https://ca.finance.yahoo.com/news/musk-pushes-back-report-special-142900333.html"
+    },
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "金額來自媒體報導，«兩家公司都沒有證實»。若屬實，輝達營收會更集中在少數大客戶，其他買家的排隊時間也可能拉長。",
+   "ind": [
+    "+先進製程與封裝",
+    "+高頻寬記憶體",
+    "-中小型雲端業者"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "lunarlink",
+   "cat": "產業",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/28–29",
+   "title": "SpaceX 申請 605 顆衛星，要替月球建通訊網",
+   "fact": "SpaceX 12 月 28 日向美國聯邦通訊委員會送件，計畫名為 Lunarlink：«288 顆»繞行月球，317 顆服務地球與月球之間的航程。‹成本與發射時間都沒有公布›。",
+   "src": [
+    {
+     "n": "AeroTime",
+     "u": "https://aerotime.aero/articles/spacex-lunarlink-moon-internet-605-satellites"
+    },
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "這是把 Starlink 的做法延伸到月球，目前只是申請階段。短期不會帶來營收，但顯示«衛星量產與發射能力»仍在擴張。",
+   "ind": [
+    "+衛星零組件",
+    "+太空通訊",
+    "~其他衛星營運商"
+   ],
+   "tags": []
+  },
+  {
+   "id": "kioxia",
+   "cat": "企業",
+   "reg": "日韓",
+   "star": 3,
+   "when": "12/28–29",
+   "title": "SK 海力士持有鎧俠的投票權，快碰到 15% 上限",
+   "fact": "東芝再賣 400 萬股，投票權降到 9.90%。SK 海力士旗下公司 9 月底為 «14.60%»，而鎧俠正買回最多 4 億股，只要買回約 4,281 萬股，比率就會‹被動升到 15%›。",
+   "src": [
+    {
+     "n": "首爾經濟日報",
+     "u": "https://en.sedaily.com/economy/2026/12/29/sk-hynix-kioxias-top-shareholder-set-to-pass-15-percent"
+    }
+   ],
+   "dir": "轉折",
+   "trend": "2017 年的協議規定，2028 年前沒有鎧俠同意不得超過 15%。SK 海力士說沒有增減持股的計畫，看點是«兩家怎麼處理上限»，以及日韓記憶體會不會走得更近。",
+   "ind": [
+    "~快閃記憶體",
+    "~日本半導體",
+    "+韓國記憶體"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "fed-dollar",
+   "cat": "總經",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/29",
+   "title": "市場押聯準會一月再升息，歐元跌到 1.0623",
+   "fact": "利率期貨反映一月升息的機率約 «82% 到 85%»。歐元兌美元跌 ‹0.42%› 至 1.0623，日圓持平在 162.75。美元指數可望寫下 2022 年以來最好的一年。",
+   "src": [
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "美元強勢來自利差，不只是避險。週四凌晨的«會議紀錄»若偏鷹，非美貨幣與新興市場會更吃力。",
+   "ind": [
+    "+美元資產",
+    "-新興市場貨幣",
+    "+日歐出口商"
+   ],
+   "tags": []
+  },
+  {
+   "id": "gold",
+   "cat": "資源",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/29",
+   "title": "金價跌到 3,542 美元，抹去前一天反彈",
+   "fact": "現貨金跌 ‹1.42%› 至 3,542.52 美元，白銀跌 1.71% 至 41.14 美元。紐約期銅跌 0.28% 至每磅 5.438 美元，比特幣也跌約 2%。",
+   "src": [
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+    }
+   ],
+   "dir": "降溫",
+   "trend": "地緣風險沒有減少，黃金卻續跌，說明«利率與美元»的影響更大。只要殖利率守在 5% 以上，貴金屬反彈就有壓力。",
+   "ind": [
+    "-金礦商",
+    "-白銀",
+    "~銅與電線電纜"
+   ],
+   "tags": []
+  },
+  {
+   "id": "stoxx",
+   "cat": "產業",
+   "reg": "歐盟",
+   "star": 2,
+   "when": "12/29",
+   "title": "歐股連八漲，STOXX 600 逼近歷史高點",
+   "fact": "STOXX 600 小漲 0.07% 至 «662.01 點»，盤中一度約 663 點，11 月的收盤紀錄是 664.14 點。能源股領先，BP 漲約 2.6%；IAG、海尼根控股等則‹下跌›。",
+   "src": [
+    {
+     "n": "MarketScreener",
+     "u": "https://www.marketscreener.com/news/european-equities-mostly-higher-in-tuesday-trading-stellantis-reportedly-asked-to-update-italy-plan-ce7959d8dd88f725"
+    },
+    {
+     "n": "The Private Banker",
+     "u": "https://leprivatebanker.com/2026/12/29/europes-stoxx-600-extends-winning-streak-to-eight-sessions-at-663-within-about-0-2-of-its-november-record/"
+    }
+   ],
+   "dir": "持續",
+   "trend": "歐股靠能源與設備股撐盤，走勢強過美股，但«年底量小»，漲幅也在縮小。能否突破紀錄，要等年後資金回來才看得準。",
+   "ind": [
+    "+能源",
+    "+半導體設備",
+    "-航空與酒類"
+   ],
+   "tags": []
+  },
+  {
+   "id": "eclac",
+   "cat": "總經",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/29",
+   "title": "拉美明年成長估 2.4%，智利今年恐是唯一衰退",
+   "fact": "聯合國拉美經委會估區域今年成長 1.9%、明年 «2.4%»。OECD 估智利今年‹萎縮 0.6%›，主因是礦業減產；巴西今年 1.8%、明年 1.6%，墨西哥今年 2%。",
+   "src": [
+    {
+     "n": "UPI／Yahoo Finance",
+     "u": "https://finance.yahoo.com/economy/articles/latin-america-faces-another-sluggish-143231673.html"
+    }
+   ],
+   "dir": "持續",
+   "trend": "低投資、弱就業與美國關稅不確定性，讓區域難以加速。智利的數字也提醒市場，«銅礦減產»已經影響整體經濟。",
+   "ind": [
+    "-智利礦業",
+    "-墨西哥汽車",
+    "~拉美消費"
+   ],
+   "tags": []
+  },
+  {
+   "id": "cuba",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/28–29",
+   "title": "川普稱空襲古巴只是「第一階段」",
+   "fact": "川普說行動還沒結束，若古巴報復將再加重打擊，但‹沒有給期限›。他也說國務卿盧比歐會在週一、週二與古巴領導人談。原油供應沒有受影響，古巴自 3 月起就沒有進口原油。",
+   "src": [
+    {
+     "n": "Newsmax／Yahoo",
+     "u": "https://www.yahoo.com/news/politics/articles/trump-cuba-strikes-phase-one-155817828.html"
+    },
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+     "n": "The Circuitry",
+     "u": "https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "軍事與談判同時進行，結果差距很大。市場目前反應平淡，真正會改變價格的是«佛羅里達海峽航運»是否受阻。",
+   "ind": [
+    "-航空與郵輪",
+    "~加勒比海航運",
+    "+國防工業"
+   ],
+   "tags": []
+  },
+  {
+   "id": "us-housing",
+   "cat": "總經",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/29",
+   "title": "美國房價年增率降到 1.9%，扣掉通膨連跌 17 個月",
+   "fact": "10 月全國房價年增 1.9%，低於前月的 2.1%；20 大城市年增 2.4%。月增 «0.2%»，略高於預期。三十年期房貸利率 10 月底為 ‹7.2%›。",
+   "src": [
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+    }
+   ],
+   "dir": "降溫",
+   "trend": "名目價格沒有大跌，實質價格卻一直縮水。高房貸利率讓屋主不想換屋，«成交量»比價格更容易先受傷。",
+   "ind": [
+    "-建商",
+    "-家電與家具",
+    "~房貸銀行"
+   ],
+   "tags": []
+  },
+  {
+   "id": "stock-perps",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/29",
+   "title": "美國法官暫停個股永續合約核准，Coinbase 下跌",
+   "fact": "紐約聯邦法官暫停 Coinbase、Kalshi 與 Bitnomial 的個股永續合約核准，主管機關須在 «1 月 5 日»前照辦。Coinbase 與 Robinhood 股價都‹跌逾 2%›。",
+   "src": [
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+    }
+   ],
+   "dir": "轉折",
+   "trend": "這類合約 11 月才獲准，現在回到法庭。爭點是新平台能否用較寬的規則提供股票槓桿商品，結果會影響«傳統交易所»的競爭位置。",
+   "ind": [
+    "-加密貨幣平台",
+    "+傳統期貨交易所",
+    "~網路券商"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ai-hearing",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/29",
+   "title": "五位 AI 巨頭執行長將於 2 月 9 日赴國會作證",
+   "fact": "眾議員帕隆表示，Anthropic、OpenAI、Meta、Alphabet 的執行長與馬斯克，將出席眾議院能源與商業委員會聽證會，時間是 «2 月 9 日»。",
+   "src": [
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "聽證會本身不等於立法，但代表‹監管壓力升高›。資料中心用電與地方反對若成為焦點，«擴建時程»可能受影響。",
+   "ind": [
+    "~大型 AI 平台",
+    "~資料中心",
+    "+資安與合規服務"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "ai-inflation",
+   "cat": "總經",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/29",
+   "title": "高盛估 AI 推高美國核心通膨約 0.5 個百分點",
+   "fact": "高盛估算，AI 讓核心個人消費支出物價多漲約 «0.5 個百分點»，其中 0.3 來自實際漲價、0.2 來自統計方式；到 2027 年底會降到約 0.15。",
+   "src": [
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+    }
+   ],
+   "dir": "分化",
+   "trend": "AI 投資正在推升零組件價格，讓聯準會更難放鬆。如果影響真的如預估般淡去，«明年下半年»的利率壓力才會減輕。",
+   "ind": [
+    "+記憶體與零組件",
+    "-個人電腦與手機",
+    "~利率敏感產業"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "ionq",
+   "cat": "企業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/29",
+   "title": "IonQ 將進標普中型股 400，量子類股同漲",
+   "fact": "IonQ 將在 «1 月 4 日»開盤前納入標普中型股 400 指數，取代 Equitable Holdings。IonQ 早盤漲逾 10%，Rigetti、D-Wave 與 Quantinuum 也上漲。",
+   "src": [
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "納入指數會帶來被動買盤，屬於«一次性因素»，和量子運算能否賺錢是兩回事。題材股‹波動大›，買盤過後要回到營收檢驗。",
+   "ind": [
+    "+量子運算",
+    "~指數型基金",
+    "~量子零組件"
+   ],
+   "tags": []
+  }
+ ],
+ "market": [
+  {
+   "n": "道瓊",
+   "v": "約 50,460",
+   "c": "−0.05%",
+   "t": "12/29 收盤",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+  },
+  {
+   "n": "標普 500",
+   "v": "7,393",
+   "c": "−0.34%",
+   "t": "12/29 收盤",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+  },
+  {
+   "n": "那斯達克 100",
+   "v": "27,756",
+   "c": "−0.60%",
+   "t": "12/29 收盤",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+  },
+  {
+   "n": "STOXX 600",
+   "v": "662.01",
+   "c": "+0.07%",
+   "t": "12/29",
+   "u": "https://www.marketscreener.com/news/european-equities-mostly-higher-in-tuesday-trading-stellantis-reportedly-asked-to-update-italy-plan-ce7959d8dd88f725"
+  },
+  {
+   "n": "日經 225",
+   "v": "60,756",
+   "c": "+1.35%",
+   "t": "12/29 收盤",
+   "u": "https://www.hkmoneyclub.com/en/2026/12/29/kospi-jumps-nearly-2-nikkei-225-reclaims-60000-mark-sk-hynix-and-kioxia-rise-about-2/"
+  },
+  {
+   "n": "KOSPI",
+   "v": "5,238",
+   "c": "+1.93%",
+   "t": "12/29 收盤",
+   "u": "https://www.hkmoneyclub.com/en/2026/12/29/kospi-jumps-nearly-2-nikkei-225-reclaims-60000-mark-sk-hynix-and-kioxia-rise-about-2/"
+  },
+  {
+   "n": "布蘭特原油",
+   "v": "89.37",
+   "c": "−0.87%",
+   "t": "12/29 結算，2 月期，美元",
+   "u": "https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t"
+  },
+  {
+   "n": "WTI 原油",
+   "v": "78.93",
+   "c": "−1.2%",
+   "t": "12/29 結算，2 月期，美元",
+   "u": "https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t"
+  },
+  {
+   "n": "黃金",
+   "v": "3,542.52",
+   "c": "−1.42%",
+   "t": "12/30 約 05:10，美元",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+  },
+  {
+   "n": "紐約期銅",
+   "v": "5.438",
+   "c": "−0.28%",
+   "t": "12/30 約 05:10，美元／磅",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+  },
+  {
+   "n": "歐洲天然氣",
+   "v": "64.75",
+   "c": "連六週下跌",
+   "t": "12/26 報導，歐元",
+   "u": "https://leprivatebanker.com/2026/12/26/eu-gas-storage-slips-to-54-95-a-record-low-for-late-december-even-as-dutch-ttf-falls-to-e64-75-on-a-sixth-weekly-loss/"
+  },
+  {
+   "n": "美元／日圓",
+   "v": "162.75",
+   "c": "持平",
+   "t": "12/30 約 05:10",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+  },
+  {
+   "n": "歐元／美元",
+   "v": "1.0623",
+   "c": "−0.42%",
+   "t": "12/30 約 05:10",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+  },
+  {
+   "n": "美國十年期殖利率",
+   "v": "5.07%",
+   "c": "+3 個基點",
+   "t": "12/30 約 05:10",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+  }
+ ],
+ "profit": [],
+ "cal": [
+  [
+   "12/30",
+   "三",
+   "22:45",
+   "芝加哥採購經理人指數；日韓股市今年最後交易日",
+   0
+  ],
+  [
+   "12/31",
+   "四",
+   "03:00",
+   "聯準會 12 月會議紀錄",
+   1
+  ],
+  [
+   "12/31",
+   "四",
+   "21:30",
+   "美國每週初領失業救濟金",
+   0
+  ],
+  [
+   "12/31",
+   "四",
+   "",
+   "布蘭特 2 月期貨到期",
+   0
+  ],
+  [
+   "1/1",
+   "五",
+   "",
+   "美國晶片法成為法律；美股休市",
+   1
+  ],
+  [
+   "1/1",
+   "五",
+   "",
+   "歐盟停止進口俄國液化天然氣",
+   1
+  ],
+  [
+   "1/4",
+   "一",
+   "",
+   "IonQ 納入標普中型股 400 指數",
+   0
+  ],
+  [
+   "1/5",
+   "二",
+   "",
+   "美國主管機關執行個股永續合約暫停令的期限",
+   0
+  ],
+  [
+   "1/5",
+   "二",
+   "11:00",
+   "三星 CES 發表會",
+   0
+  ],
+  [
+   "1/5",
+   "二",
+   "23:00",
+   "美國 ISM 製造業指數、職缺數",
+   0
+  ],
+  [
+   "1/6",
+   "三",
+   "",
+   "歐元區通膨",
+   0
+  ],
+  [
+   "1/6",
+   "三",
+   "",
+   "CES 開展（至 1/9）",
+   0
+  ],
+  [
+   "1/8",
+   "五",
+   "21:30",
+   "美國 12 月就業報告",
+   1
+  ],
+  [
+   "1/10",
+   "日",
+   "",
+   "中國暫緩稀土擴大管制，公告所載到期日（續延公告未發布）",
+   1
+  ]
+ ],
+ "hot_min": 3,
+ "gaps": [
+  "台股 12/29 收盤沒有更新：這次開不了證交所與兩個指標網站，也沒有可用的雲端瀏覽器。八檔全部保留 12/28 的價量與原本的指標日期。",
+  "日經與 KOSPI 是 12/29 收盤；歐洲天然氣沿用 12/26 的報導。今天的亞洲盤還沒開始。",
+  "美國七年期公債標售結果沒有查到。",
+  "STOXX 600 有約 663 點與 662.01 點兩種數字，前者是較早的盤中報導，行情採較晚的 662.01 點；該頁沒有註明是不是正式收盤價。",
+  "道瓊 12/29 收盤有 50,456 與 50,461 兩種數字，因此只列約數。美光跌幅有 4.7% 到 5% 幾種寫法，採約 4.8%。",
+  "晶片法生效日各家寫法不同，多數報導寫 1 月 1 日。",
+  "SpaceX 採購輝達晶片的 2,500 億美元出自紐約時報，這裡引用的是轉述報導，沒有讀到原文，也沒有查到輝達的回應。",
+  "中國、俄羅斯與中東的企業新聞偏少，低軌衛星與機器人也沒有查到可確認的當日大事，因此沒有湊數。中國央行 2027 年政策與倫敦銅的報導開不了頁面，沒有收錄。"
+ ]
+}
