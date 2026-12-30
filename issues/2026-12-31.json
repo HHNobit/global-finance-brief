@@ -1,0 +1,734 @@
+{
+ "date": "2026-12-31",
+ "wd": "週四",
+ "made": "2026/12/31 06:49",
+ "lead": "聯準會紀錄偏鷹，道瓊失守五萬點；«布蘭特跌到 87.03 美元»",
+ "sum": "幾乎所有官員都認為還要升息，美股‹連三天收低›。美國原油庫存大增，壓過沙國油輪中彈的消息。SK 海力士砸 65.3 億歐元買設備，Google 證實 Gemini 程式碼遭竊。接下來看«元旦生效»的美國晶片限制。",
+ "items": [
+  {
+   "id": "fed-minutes",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/31 03:00",
+   "title": "聯準會紀錄偏鷹：幾乎所有官員認為還要再升息",
+   "fact": "12 月 8 至 9 日會議一致同意升息一碼，利率到 4% 至 4.25%。紀錄顯示«幾乎所有與會者»認為後續仍需升息，有幾位原本支持‹一次升兩碼›。市場估一月再升一碼的機率約 85%。",
+   "src": [
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+    },
+    {
+     "n": "StockTitan",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "多數官員認為通膨降溫已經停滯，也不覺得金融環境夠緊。紀錄寫成時還沒看到 11 月核心物價年增 «3.4%»，接下來 1 月 8 日的就業報告更關鍵。",
+   "ind": [
+    "-房地產",
+    "-高估值科技股",
+    "+美元資產",
+    "~銀行"
+   ],
+   "tags": []
+  },
+  {
+   "id": "us-stocks",
+   "cat": "總經",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/30",
+   "title": "美股連三天收低，道瓊失守五萬點",
+   "fact": "道瓊跌 ‹0.98%› 至 49,967.99，標普 500 跌 0.84% 至 7,331.42，那斯達克跌 0.83%。標普 11 個類股全跌，羅素 2000 跌 1.53%；輝達跌約 2.5%。",
+   "src": [
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+    },
+    {
+     "n": "AP／BNN Bloomberg",
+     "u": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/"
+    }
+   ],
+   "dir": "降溫",
+   "trend": "殖利率幾乎沒動，股市卻全面下跌，壓力來自«升息還沒結束»的預期。年底成交清淡會放大波動，標普本月可能是連續第四個月下跌。",
+   "ind": [
+    "-科技股",
+    "-中小型股",
+    "~金融"
+   ],
+   "tags": []
+  },
+  {
+   "id": "oil",
+   "cat": "資源",
+   "reg": "中東",
+   "star": 3,
+   "when": "12/30",
+   "title": "美國原油庫存大增，布蘭特跌到 87.03 美元",
+   "fact": "布蘭特二月期貨收 «87.03 美元»，跌 ‹2.62%›；WTI 收 76.36 美元，跌 3.26%。美國上週原油庫存增加 496 萬桶，市場原本預期減少約 210 萬桶。",
+   "src": [
+    {
+     "n": "The Circuitry",
+     "u": "https://thecircuitry.to/article/brent-settles-at-8703-and-wti-at-7636-as-a-us-stock-build-hits-oil-myanhmu1"
+    },
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+    }
+   ],
+   "dir": "降溫",
+   "trend": "供給面數字壓過了戰事消息。Kpler 估 12 月中東出口約每天 2,380 萬桶，是«開戰以來最多»。不過美伊談判仍無進展，價格容易因單一事件反彈。",
+   "ind": [
+    "+航空與海運",
+    "+塑化",
+    "-產油商"
+   ],
+   "tags": []
+  },
+  {
+   "id": "jazan",
+   "cat": "資源",
+   "reg": "中東",
+   "star": 3,
+   "when": "12/29–30",
+   "title": "沙烏地吉贊煉油廠旁油輪中彈，紅海出口路線受威脅",
+   "fact": "英國海事單位通報，一艘油輪 12 月 30 日在吉贊煉油廠遭不明物體擊中，船員平安，‹攻擊者不明›。葉門青年運動前一天宣稱攻擊沙國多處能源設施，並要船隻避開七個沙國港口。",
+   "src": [
+    {
+     "n": "CTOL Digital",
+     "u": "https://www.ctol.digital/news/israel-uae-ambassador-recall-saudi-jazan-tanker-strike-oil-shipping-risk/"
+    },
+    {
+     "n": "Eastern Herald",
+     "u": "https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "沙國用紅海的延布港繞開荷莫茲，11 月約每天裝運 «300 萬桶»，接近出口的一半。目前沒有出口中斷的證據，但這條備援路線的保險與運費成本可能上升。",
+   "ind": [
+    "-油輪與貨運",
+    "+國防工業",
+    "~煉油"
+   ],
+   "tags": []
+  },
+  {
+   "id": "chip-response",
+   "cat": "政策",
+   "reg": "中俄",
+   "star": 3,
+   "when": "12/30",
+   "title": "中國官方顧問：對美晶片限制的反制會先小後大",
+   "fact": "Quartz 轉述彭博報導，與中國政府有關的研究人員與顧問預期，美國新限制一月生效後，北京會先採取«有限度的反制»，把較重的手段留作後手。官方‹還沒有公布措施›。",
+   "src": [
+    {
+     "n": "Quartz",
+     "u": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026"
+    }
+   ],
+   "dir": "持續",
+   "trend": "這降低了年初就全面對抗的機率，但只是顧問的看法，不是決定。1 月 10 日稀土管制暫緩到期，會是檢驗態度的第一個時間點。",
+   "ind": [
+    "~稀土",
+    "-晶片製造設備",
+    "~AI伺服器"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "oracle-broadcom",
+   "cat": "企業",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/29–30",
+   "title": "媒體報導：甲骨文擬借約 157 億美元買 OpenAI 自研晶片",
+   "fact": "The Information 報導，博通同意為甲骨文部署 OpenAI 的 Jalapeño 晶片提供大部分融資，金額約 «157 億美元»。這裡引用的是轉述報導，‹沒有查到公司證實›。",
+   "src": [
+    {
+     "n": "AI Affairs",
+     "u": "https://www.aiaffairs.com/audio/2026-12-30/"
+    },
+    {
+     "n": "Proactive",
+     "u": "https://www.proactiveinvestors.com/companies/news/1104145/oracle-said-to-be-exploring-15-7-billion-broadcom-loan-for-openai-s-jalapeno-chips-1104145.html"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "晶片供應商開始替客戶籌錢，可以加快自研晶片上線，也把風險留在供應鏈裡。報導提到放款方要三年期而不是五年期，顯示«債權人轉趨謹慎»。",
+   "ind": [
+    "+自研晶片",
+    "+先進製程與封裝",
+    "-資料中心債權人"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "gemini-theft",
+   "cat": "企業",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/29–30",
+   "title": "Google 揭露 Gemini 程式碼遭竊，資安股大漲",
+   "fact": "Alphabet 向美國證管會申報，入侵者複製了«兩個 Gemini 模型»版本的程式碼。公司說沒有發現模型被竄改，也沒有客戶資料外洩的跡象。Alphabet 收跌約 ‹1.2%›，資安股盤中普遍上漲。",
+   "src": [
+    {
+     "n": "AI Affairs",
+     "u": "https://www.aiaffairs.com/audio/2026-12-30/"
+    },
+    {
+     "n": "StockTitan",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+    },
+    {
+     "n": "AP／BNN Bloomberg",
+     "u": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "AI 模型本身成了攻擊目標，企業會更願意為«模型與雲端防護»付費。但資安類股今年已漲很多，好消息反映得也快。",
+   "ind": [
+    "+資安",
+    "-大型AI平台",
+    "~雲端服務"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "hynix-asml",
+   "cat": "企業",
+   "reg": "日韓",
+   "star": 3,
+   "when": "12/30",
+   "title": "SK 海力士斥資 65.3 億歐元向艾司摩爾買設備",
+   "fact": "SK 海力士董事會 12 月 30 日決議採購深紫外光曝光機，總額 «65.3 億歐元»（約 9.31 兆韓元），相當於總資產的 5.3%。最後一台預計 2028 年底前交貨。",
+   "src": [
+    {
+     "n": "The Inference",
+     "u": "https://theinference.org/article/sk-hynix-commits-eur-6-53-billion-to-asml-scanners-with-the-final-unit-due-end-2028"
+    },
+    {
+     "n": "StockTitan",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "在記憶體股下跌時仍簽下兩年訂單，表示公司對需求看得比股價遠。另一面是‹擴產會增加未來供給›，2028 年前後的價格要留意。",
+   "ind": [
+    "+半導體設備",
+    "+高頻寬記憶體",
+    "~記憶體價格"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "ai-power",
+   "cat": "產業",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/30",
+   "title": "AI 搶電：NRG 要在德州蓋 32 億美元燃氣電廠",
+   "fact": "NRG 簽下約 «1.2 GW» 的資料中心長期供電合約，客戶未具名，德州新電廠首部機組預計 2029 年底運轉。另一家電力園區業者 Fermi 也簽下 605 MW 轉租約，股價盤中卻跌 ‹約 18%›。",
+   "src": [
+    {
+     "n": "路透／SquawkNews",
+     "u": "https://squawknews.com/news/1173936-nrg-to-invest-3-2-billion-in-texas-gas-plant-for-ai-data-center-deal"
+    },
+    {
+     "n": "StockTitan",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+    }
+   ],
+   "dir": "分化",
+   "trend": "有電可用的業者拿到長約，但市場開始看條款。Fermi 的客戶在明年 3 月底前«仍可退出»，說明簽約不等於收入。",
+   "ind": [
+    "+燃氣輪機",
+    "+變壓器與重電",
+    "~獨立發電商"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "korea-japan",
+   "cat": "總經",
+   "reg": "日韓",
+   "star": 3,
+   "when": "12/30",
+   "title": "日韓股市封關：日經全年漲約 21%，韓股漲 22.9%",
+   "fact": "日經 225 收 «61,060.46 點»，漲 0.50%；KOSPI 收 5,177.80 點，跌 ‹1.16%›。三星電子與 SK 海力士都跌逾 2%，鎧俠漲約 4%。韓股比 6 月收盤高點低了 43.2%。",
+   "src": [
+    {
+     "n": "首爾經濟日報",
+     "u": "https://en.sedaily.com/market/2026/12/30/kospi-ends-2026-at-517780-after-topping-9000"
+    },
+    {
+     "n": "HK MoneyClub",
+     "u": "https://www.hkmoneyclub.com/en/2026/12/30/kospi-drops-over-1-sk-hynix-and-samsung-fall-over-2-kioxia-jumps-4/"
+    }
+   ],
+   "dir": "分化",
+   "trend": "兩地全年漲幅接近，過程差很多。韓股高度集中在記憶體，«波動也跟著記憶體走»；日本十年期公債殖利率年底升到 2.785%，明年資金成本會更高。",
+   "ind": [
+    "-韓國記憶體",
+    "+日本半導體",
+    "~日本銀行"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "robbyant",
+   "cat": "產業",
+   "reg": "中俄",
+   "star": 3,
+   "when": "12/29",
+   "title": "螞蟻旗下靈波科技募得 60 億人民幣，做機器人大腦",
+   "fact": "螞蟻集團支持的 Robbyant 宣布完成 A 輪募資 «60 億人民幣»（約 8.96 億美元），超過 20 家機構參與，包括中國電信的 AI 投資基金與深創投。",
+   "src": [
+    {
+     "n": "TechNode",
+     "u": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/"
+    },
+    {
+     "n": "AI Affairs",
+     "u": "https://www.aiaffairs.com/audio/2026-12-30/"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "資金從機器人本體轉向«控制機器人的模型»。單輪金額很大，但這筆錢要先變成可用產品；報導沒有提到營收或量產數字。",
+   "ind": [
+    "+機器人模型與軟體",
+    "+伺服馬達與感測器",
+    "~人形機器人整機"
+   ],
+   "tags": [
+    "AI",
+    "機器人"
+   ]
+  },
+  {
+   "id": "moore-threads",
+   "cat": "產業",
+   "reg": "中俄",
+   "star": 2,
+   "when": "12/30",
+   "title": "摩爾線程發表 256 顆晶片的訓練系統，對標輝達",
+   "fact": "中國 GPU 業者摩爾線程推出 MTT C256，用 «256 顆» S6000 晶片組成。公司稱在單一模型測試中比輝達 Blackwell NVL72 快 6%，‹沒有看到第三方驗證›。",
+   "src": [
+    {
+     "n": "AI Affairs",
+     "u": "https://www.aiaffairs.com/audio/2026-12-30/"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "用更多顆晶片補單顆效能，是中國在出口限制下的主要路線。這次晶片數約為對手的 «3.5 倍»，耗電與成本才是能否普及的關鍵。",
+   "ind": [
+    "+中國AI晶片",
+    "+高速互連",
+    "-輝達中國業務"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "grok",
+   "cat": "企業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/30",
+   "title": "紐時報導 SpaceX 用對手模型訓練 Grok，股價下跌",
+   "fact": "紐約時報報導，SpaceX 工程師暗中使用 Anthropic 的模型來訓練 Grok。消息後 SpaceX 與特斯拉在 12 月 30 日美股盤中‹走低›。這裡引用的是愛爾蘭時報的轉述。",
+   "src": [
+    {
+     "n": "愛爾蘭時報",
+     "u": "https://www.irishtimes.com/business/2026/12/30/european-stocks-extend-gains-for-ninth-day-in-year-end-rally/"
+    }
+   ],
+   "dir": "震盪",
+   "trend": "如果屬實，爭議會落在«服務條款與智慧財產»，也可能成為 2 月國會聽證會的題目。目前沒有查到 SpaceX 的回應。",
+   "ind": [
+    "~大型AI平台",
+    "~低軌衛星"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "stoxx",
+   "cat": "總經",
+   "reg": "歐盟",
+   "star": 2,
+   "when": "12/30",
+   "title": "歐股連九漲，創去年五月以來最長紀錄",
+   "fact": "STOXX 600 漲約 «0.13%» 至 662.90 點，盤中一度越過 11 月的紀錄高點。德國 DAX 漲 0.35% 至 26,585 點，全年漲 8.55%。成交量只有近 30 天平均的‹一半左右›。",
+   "src": [
+    {
+     "n": "愛爾蘭時報",
+     "u": "https://www.irishtimes.com/business/2026/12/30/european-stocks-extend-gains-for-ninth-day-in-year-end-rally/"
+    },
+    {
+     "n": "MLQ",
+     "u": "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
+    }
+   ],
+   "dir": "持續",
+   "trend": "歐股和美股走勢分開，靠的是油價回落與輪動資金。量這麼小，«突破紀錄»的說服力有限，要等一月資金回來確認。",
+   "ind": [
+    "+旅遊與航空",
+    "-零售",
+    "-房地產"
+   ],
+   "tags": []
+  },
+  {
+   "id": "starplus",
+   "cat": "企業",
+   "reg": "歐盟",
+   "star": 3,
+   "when": "12/30",
+   "title": "Stellantis 把美國電池合資廠持股賣給三星 SDI",
+   "fact": "Stellantis 同意以 «8.12 億美元»，把 StarPlus Energy 的 49% 股權賣給三星 SDI，預計 2027 年完成。股價當天跌約 0.5%，今年累計跌‹約七成›。",
+   "src": [
+    {
+     "n": "MLQ",
+     "u": "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
+    }
+   ],
+   "dir": "轉折",
+   "trend": "車廠退出這座電池廠、換回現金，反映電動車需求不如當初規劃。三星 SDI 取得完整主導權後，能否把產能轉給«其他用途或客戶»是看點。",
+   "ind": [
+    "-電動車電池",
+    "~三星SDI",
+    "+儲能"
+   ],
+   "tags": []
+  },
+  {
+   "id": "rs-group",
+   "cat": "企業",
+   "reg": "歐盟",
+   "star": 2,
+   "when": "12/30",
+   "title": "英國零件通路商 RS 遭網攻，股價跌 7.7%",
+   "fact": "RS Group 表示，歐非中東與亞太業務遭入侵，可能造成最多 «1 億英鎊»的一次性營收損失，並影響 2027 財年獲利。事件已受控，網站已恢復，股價跌 ‹7.71%›。",
+   "src": [
+    {
+     "n": "MLQ",
+     "u": "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
+    },
+    {
+     "n": "愛爾蘭時報",
+     "u": "https://www.irishtimes.com/business/2026/12/30/european-stocks-extend-gains-for-ninth-day-in-year-end-rally/"
+    }
+   ],
+   "dir": "震盪",
+   "trend": "工業零件通路停擺，會直接拖到工廠維修與備料。和 Google 的事件放在一起看，«資安風險»已經能在一天內反映到營收與股價。",
+   "ind": [
+    "-電子零件通路",
+    "+資安",
+    "~工廠維修備料"
+   ],
+   "tags": []
+  },
+  {
+   "id": "reckitt",
+   "cat": "企業",
+   "reg": "歐盟",
+   "star": 2,
+   "when": "12/30",
+   "title": "利潔時付最多 4.25 億美元，和解美國嬰兒奶粉訴訟",
+   "fact": "英國消費品公司利潔時同意支付最多 «4.25 億美元»，處理旗下美贊臣超過 15,000 件美國嬰兒配方奶粉求償。股價漲約 1.5%。",
+   "src": [
+    {
+     "n": "愛爾蘭時報",
+     "u": "https://www.irishtimes.com/business/2026/12/30/european-stocks-extend-gains-for-ninth-day-in-year-end-rally/"
+    },
+    {
+     "n": "MLQ",
+     "u": "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
+    }
+   ],
+   "dir": "轉折",
+   "trend": "金額有了上限，市場把它當成不確定性下降。接下來看公司會不會«重新考慮»營養品事業的去留。",
+   "ind": [
+    "+消費必需品",
+    "~嬰兒配方奶粉"
+   ],
+   "tags": []
+  },
+  {
+   "id": "brazil",
+   "cat": "企業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/29–30",
+   "title": "巴西銀行將換執行長，巴西股市收高 0.74%",
+   "fact": "巴西銀行證實收到財政部公文，提名馬拉尼昂接任執行長，現任者留任到內部程序完成，股價 12 月 29 日漲 2.5%。Ibovespa 收 «168,225 點»；零售商 Magazine Luiza 則‹重挫約 20%›。",
+   "src": [
+    {
+     "n": "Rio Times 巴西晨報",
+     "u": "https://www.riotimesonline.com/brazils-financial-morning-call-for-wednesday-december-30-2026/"
+    }
+   ],
+   "dir": "分化",
+   "trend": "政策利率停在 13.75%，央行估 2027 年通膨仍有 5.1%。高利率對«靠分期付款的零售業»傷害最大，國營銀行的人事則要看獨立性。",
+   "ind": [
+    "+巴西銀行業",
+    "-巴西零售",
+    "~國營企業"
+   ],
+   "tags": []
+  },
+  {
+   "id": "argentina-soy",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 2,
+   "when": "2027/1/1 起",
+   "title": "阿根廷元旦起逐月調降黃豆出口稅",
+   "fact": "黃豆出口稅從 24% 降到 23.75%，是 «24 次逐月調降»的第一步，2027 年 12 月降到 21%，再過一年到 15%。",
+   "src": [
+    {
+     "n": "Rio Times 拉美",
+     "u": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-30-2026"
+    }
+   ],
+   "dir": "持續",
+   "trend": "降幅小但路徑清楚，農民可能把部分出貨‹往後延›，等更低的稅率。長期會增加阿根廷黃豆與豆粕的出口競爭力。",
+   "ind": [
+    "+阿根廷農業",
+    "~黃豆與豆粕",
+    "-美國黃豆出口"
+   ],
+   "tags": []
+  }
+ ],
+ "market": [
+  {
+   "n": "道瓊",
+   "v": "49,967.99",
+   "c": "−0.98%",
+   "t": "12/30 收盤",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+  },
+  {
+   "n": "標普 500",
+   "v": "7,331.42",
+   "c": "−0.84%",
+   "t": "12/30 收盤",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+  },
+  {
+   "n": "那斯達克 100",
+   "v": "27,555.18",
+   "c": "−0.72%",
+   "t": "12/30 收盤",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+  },
+  {
+   "n": "STOXX 600",
+   "v": "662.90",
+   "c": "+0.13%",
+   "t": "12/30 收盤",
+   "u": "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
+  },
+  {
+   "n": "日經 225",
+   "v": "61,060.46",
+   "c": "+0.50%",
+   "t": "12/30 封關",
+   "u": "https://www.hkmoneyclub.com/en/2026/12/30/kospi-drops-over-1-sk-hynix-and-samsung-fall-over-2-kioxia-jumps-4/"
+  },
+  {
+   "n": "KOSPI",
+   "v": "5,177.80",
+   "c": "−1.16%",
+   "t": "12/30 封關",
+   "u": "https://en.sedaily.com/market/2026/12/30/kospi-ends-2026-at-517780-after-topping-9000"
+  },
+  {
+   "n": "布蘭特原油",
+   "v": "87.03",
+   "c": "−2.62%",
+   "t": "12/30 結算，2 月期，美元",
+   "u": "https://thecircuitry.to/article/brent-settles-at-8703-and-wti-at-7636-as-a-us-stock-build-hits-oil-myanhmu1"
+  },
+  {
+   "n": "WTI 原油",
+   "v": "76.36",
+   "c": "−3.26%",
+   "t": "12/30 結算，2 月期，美元",
+   "u": "https://thecircuitry.to/article/brent-settles-at-8703-and-wti-at-7636-as-a-us-stock-build-hits-oil-myanhmu1"
+  },
+  {
+   "n": "黃金",
+   "v": "3,523.10",
+   "c": "−0.50%",
+   "t": "12/31 約 05:20，美元",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+  },
+  {
+   "n": "白銀",
+   "v": "40.45",
+   "c": "−1.75%",
+   "t": "12/31 約 05:20，美元",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+  },
+  {
+   "n": "紐約期銅",
+   "v": "5.4875",
+   "c": "+0.96%",
+   "t": "12/31 約 05:20，美元／磅",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+  },
+  {
+   "n": "歐洲天然氣",
+   "v": "64.75",
+   "c": "連六週下跌",
+   "t": "12/26 報導，歐元",
+   "u": "https://leprivatebanker.com/2026/12/26/eu-gas-storage-slips-to-54-95-a-record-low-for-late-december-even-as-dutch-ttf-falls-to-e64-75-on-a-sixth-weekly-loss/"
+  },
+  {
+   "n": "美元／日圓",
+   "v": "162.75",
+   "c": "持平",
+   "t": "12/30 約 05:10",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+  },
+  {
+   "n": "歐元／美元",
+   "v": "約 1.0600",
+   "c": "−0.25%",
+   "t": "12/30 美股收盤後",
+   "u": "https://global-view.com/market-desk/evening-wrap-year-end-dollar-strength/"
+  },
+  {
+   "n": "美國十年期殖利率",
+   "v": "5.062%",
+   "c": "−0.2 個基點",
+   "t": "12/31 約 05:20",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+  }
+ ],
+ "profit": [],
+ "cal": [
+  [
+   "12/31",
+   "四",
+   "",
+   "日韓、德國、義大利股市休市；倫敦交易半天",
+   0
+  ],
+  [
+   "12/31",
+   "四",
+   "21:30",
+   "美國每週初領失業救濟金",
+   0
+  ],
+  [
+   "1/1",
+   "五",
+   "",
+   "美國新晶片限制預計生效；美股休市",
+   1
+  ],
+  [
+   "1/1",
+   "五",
+   "",
+   "歐盟停止進口俄國液化天然氣",
+   1
+  ],
+  [
+   "1/1",
+   "五",
+   "",
+   "阿根廷黃豆出口稅開始逐月調降",
+   0
+  ],
+  [
+   "1/4",
+   "一",
+   "",
+   "日韓股市新年開盤；IonQ 納入標普中型股 400 指數",
+   0
+  ],
+  [
+   "1/5",
+   "二",
+   "",
+   "美國主管機關執行個股永續合約暫停令的期限",
+   0
+  ],
+  [
+   "1/5",
+   "二",
+   "11:00",
+   "三星 CES 發表會",
+   0
+  ],
+  [
+   "1/5",
+   "二",
+   "23:00",
+   "美國 ISM 製造業指數、職缺數",
+   0
+  ],
+  [
+   "1/6",
+   "三",
+   "",
+   "歐元區通膨",
+   0
+  ],
+  [
+   "1/6",
+   "三",
+   "",
+   "CES 開展（至 1/9）",
+   0
+  ],
+  [
+   "1/8",
+   "五",
+   "21:30",
+   "美國 12 月就業報告",
+   1
+  ],
+  [
+   "1/10",
+   "日",
+   "",
+   "中國暫緩稀土擴大管制，公告所載到期日（續延公告未發布）",
+   1
+  ]
+ ],
+ "hot_min": 3,
+ "gaps": [
+  "台股 12/29 與 12/30 都沒有更新：這次沒有雲端瀏覽器，證交所與兩個指標網站也開不了。八檔全部保留 12/28 的價量與原本的指標日期。",
+  "歐洲天然氣沿用 12/26 的報導。美元／日圓沿用 12/30 清晨的數字；12/30 收盤價位沒有查到，只知道美元對日圓約跌 0.26%。歐元價位取自外匯報導標題，是約數。",
+  "布蘭特 87.03 美元是 12/30 到期的 2 月合約，3 月合約低約 2 美元，明天的數字會因換月而變低。昨天行事曆把到期日寫成 12/31，更正為 12/30。",
+  "STOXX 600 漲幅有 0.13% 與 0.2% 兩種寫法，採附有點位的 0.13%。",
+  "三星電子跌幅有 2.32% 與 2.76%、SK 海力士有 2.25% 與 2.85% 兩種數字，因此只寫跌逾 2%。",
+  "一月升息機率有約 85% 與接近 90% 兩種寫法，採紀錄公布前後的 85%。",
+  "Fermi 與資安股的漲跌是盤中數字，沒有查到收盤價。NRG 的路透原稿只看得到標題，細節取自 StockTitan。",
+  "甲骨文融資案有 157 億與最多 160 億美元兩種寫法；Proactive 那一頁只看到標題，沒有讀到內文。",
+  "美國晶片限制的生效日，多數先前報導寫 1 月 1 日，今天讀到的報導只寫一月。",
+  "低軌衛星沒有查到過去 24 小時可確認的大事；俄羅斯沒有查到合適的新聞，因此沒有湊數。"
+ ]
+}
