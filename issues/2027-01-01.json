@@ -1,0 +1,756 @@
+{
+ "date": "2027-01-01",
+ "wd": "週五",
+ "made": "2027/01/01 06:49",
+ "lead": "川普考慮再打伊朗，«布蘭特一天漲 7.1%»；美國精煉銅今天起課 15% 關稅",
+ "sum": "油價與銅價同一天大漲，十年期美債殖利率升到 «5.21%»，美股‹連四跌›收官，標普全年漲 6.1%。美國晶片出口限制今天生效，特斯拉公開第三代 Optimus。接下來看«川普對伊朗的決定»與北京的回應。",
+ "items": [
+  {
+   "id": "oil-iran",
+   "cat": "資源",
+   "reg": "中東",
+   "star": 3,
+   "when": "12/31",
+   "title": "川普考慮再打伊朗，布蘭特一天漲 7.1%",
+   "fact": "布蘭特三月期貨收 «90.33 美元»，漲 7.13%；WTI 收 80.87 美元，漲 5.91%。媒體報導川普 12 月 30 日在海湖莊園和國安官員討論重啟大規模空襲，‹還沒有做決定›。",
+   "src": [
+    {
+     "n": "StockTitan",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+     "n": "Longbridge／華爾街見聞",
+     "u": "https://longbridge.com/en/news/310210433"
+    },
+    {
+     "n": "ABC News（澳洲）",
+     "u": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "前一天油價才因庫存大增而下跌，一則戰事報導就全部翻轉。布蘭特 2026 年漲約 «48%»。這波漲的是風險溢價，川普怎麼決定，比供需數字更能左右短期價格。",
+   "ind": [
+    "+石油與天然氣",
+    "-航空與郵輪",
+    "-石化",
+    "~通膨"
+   ],
+   "tags": []
+  },
+  {
+   "id": "copper-tariff",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 3,
+   "when": "1/1 13:01 生效",
+   "title": "美國精煉銅今天起課 15% 關稅，紐約銅價跳漲 10%",
+   "fact": "川普 12 月 30 日簽署公告，精煉銅進口課 «15%»，2028 年元旦升到 30%；礦石、精礦與廢銅不在內。紐約三月期銅收每磅 6.0310 美元，漲 «10.06%»。",
+   "src": [
+    {
+     "n": "StockTitan",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+     "n": "Rio Times",
+     "u": "https://www.riotimesonline.com/grupo-mexico-stock-jumps-us-copper-tariff/"
+    },
+    {
+     "n": "Motley Fool",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "漲的主要是美國價格，倫敦銅早盤只漲約 2.6%，«兩地價差»拉大。荷興銀行分析師提醒，美國庫存很高，15% 關稅不等於美國銅價就該漲 15%。",
+   "ind": [
+    "+美國銅礦",
+    "-電線電纜",
+    "-電網與資料中心設備",
+    "~智利與祕魯出口"
+   ],
+   "tags": []
+  },
+  {
+   "id": "us-stocks",
+   "cat": "總經",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/31 收盤",
+   "title": "美股連四跌收官，標普全年漲 6.1%",
+   "fact": "標普 500 收 7,265.61 點，跌 ‹0.90%›；那斯達克收 24,493.17 點，跌 0.96%；道瓊跌 0.88%。標普全年漲 «6.14%»，月線連四個月下跌，是 2011 年以來最長。",
+   "src": [
+    {
+     "n": "StockTitan",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/"
+    },
+    {
+     "n": "Motley Fool",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+    }
+   ],
+   "dir": "降溫",
+   "trend": "標普盤中一度跌 1.35%，收盤前收回一部分。全年仍上漲，但漲幅比 2025 年的 16.4% 小很多，«AI 題材»帶動大盤的力道變弱。下一個交易日是 1 月 4 日。",
+   "ind": [
+    "-科技股",
+    "-運輸",
+    "+能源"
+   ],
+   "tags": []
+  },
+  {
+   "id": "chip-law",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 3,
+   "when": "1/1",
+   "title": "美國晶片出口限制今天生效，晶片股全面走低",
+   "fact": "國會 12 月 21 日通過、限制中國取得先進晶片的法律，«1 月 1 日»開始適用。美光跌 ‹2.61%›、博通跌 1.74%、超微跌 1.41%、輝達跌 1.33%。",
+   "src": [
+    {
+     "n": "StockTitan",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+     "n": "Storm Media",
+     "u": "https://world.storm.mg/articles/1196227"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "法律上路後，焦點換成北京怎麼回應。先前報導說官方顧問預期«先輕後重»；這次沒有查到中國已公布的新措施。1 月 10 日稀土管制暫緩到期是下一個觀察點。",
+   "ind": [
+    "-美國晶片出口商",
+    "+中國自研晶片",
+    "~稀土"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "yields",
+   "cat": "總經",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/31",
+   "title": "十年期美債殖利率升到 5.21%，1999 年以來最高年底水準",
+   "fact": "美國財政部公布的十年期殖利率為 «5.21%»，前一天是 5.06%。同日公布的每週初領失業救濟金為 18.8 萬人，略低於預期的 19 萬人。",
+   "src": [
+    {
+     "n": "StockTitan",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+     "n": "Global View",
+     "u": "https://global-view.com/market-desk/us-treasury-yields-up-sharply-at-years-ewnd/"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "油價大漲加重通膨疑慮，就業又沒有轉弱，«升息預期»難以降溫。通常避險時會買公債，這次債券卻被賣出，顯示市場更怕通膨。",
+   "ind": [
+    "-房地產",
+    "-高負債企業",
+    "~銀行"
+   ],
+   "tags": []
+  },
+  {
+   "id": "hormuz-mines",
+   "cat": "資源",
+   "reg": "中東",
+   "star": 2,
+   "when": "12/31",
+   "title": "伊朗稱七艘油輪在荷莫茲觸雷，警告別走未授權航道",
+   "fact": "伊朗軍方說，«七艘油輪»在荷莫茲海峽觸雷起火。‹路透無法查證›，美軍過去也曾反駁類似說法。海事單位統計，12 月海峽內有 22 艘船遇襲。",
+   "src": [
+    {
+     "n": "ABC News（澳洲）",
+     "u": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990"
+    },
+    {
+     "n": "StockTitan",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "伊朗外長說已「準備好開戰」，也看不出美方談判的誠意。卡達與阿曼仍在斡旋。即使觸雷數字未證實，«保險與運費»仍會先反應。",
+   "ind": [
+    "-航運",
+    "-亞洲煉油廠",
+    "+油輪運價",
+    "+國防"
+   ],
+   "tags": []
+  },
+  {
+   "id": "redsea",
+   "cat": "資源",
+   "reg": "中東",
+   "star": 2,
+   "when": "12/31",
+   "title": "青年運動開始在紅海南部布放漂流水雷",
+   "fact": "沙烏地領導的聯軍說，葉門青年運動已在«紅海南部»布放漂流水雷。沙國也表示，12 月 30 日深夜攔下一枚射向利雅德的彈道飛彈，‹沒有立即的損害報告›。",
+   "src": [
+    {
+     "n": "ABC News（澳洲）",
+     "u": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "紅海是沙國繞開荷莫茲的出口路線。兩條航道同時有水雷威脅，«備援空間»就變小。這是聯軍單方說法，要看後續是否有船隻受損。",
+   "ind": [
+    "-航運",
+    "-沙國石油出口",
+    "~海上保險"
+   ],
+   "tags": []
+  },
+  {
+   "id": "copper-miners",
+   "cat": "企業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/31 收盤",
+   "title": "銅礦股大漲：Freeport 漲 12.5%，南方銅業漲 4.5%",
+   "fact": "Freeport-McMoRan 漲 «12.53%»，Hudbay 漲 13.05%，Ivanhoe Electric 漲 16.67%。在倫敦掛牌的安托法加斯塔、嘉能可與英美資源也都漲超過 4%。",
+   "src": [
+    {
+     "n": "StockTitan",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+     "n": "Motley Fool",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+    },
+    {
+     "n": "愛爾蘭時報",
+     "u": "https://www.irishtimes.com/business/markets/2026/12/31/markets-in-europe-leave-2026-behind-with-strong-gains-over-the-year/"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "在美國境內生產的業者漲最多，因為它們«不用付關稅»。不少新礦要到 2029 年以後才出銅，短期補不上進口，股價反映的是未來幾年的價差。",
+   "ind": [
+    "+美國銅礦",
+    "+礦業設備",
+    "-用銅製造業"
+   ],
+   "tags": []
+  },
+  {
+   "id": "canada-auto",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/31",
+   "title": "美國要把加拿大汽車與零件關稅提高到 35%",
+   "fact": "多家媒體報導，白宮計畫把加拿大汽車與零件關稅調到 «35%»，StockTitan 寫目前是 25%。‹內文沒有讀到›，生效日與美國零件扣抵的算法未能確認。",
+   "src": [
+    {
+     "n": "Axios",
+     "u": "https://www.axios.com/2026/12/31/trump-trade-canada-autos"
+    },
+    {
+     "n": "CBC",
+     "u": "https://cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575"
+    },
+    {
+     "n": "NBC News",
+     "u": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "北美汽車零件會多次跨境，稅率提高會«層層疊加»到車價。實際影響要看美國製零件能不能扣除，等正式文件。",
+   "ind": [
+    "-汽車",
+    "-汽車零件",
+    "~美國車價"
+   ],
+   "tags": []
+  },
+  {
+   "id": "optimus",
+   "cat": "產業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/31",
+   "title": "特斯拉公開 Optimus 第三代，強調全程自主",
+   "fact": "特斯拉發布 «159 秒»影片，稱機器人靠自身鏡頭與運算完成動作，沒有遠端操控，‹沒有第三方驗證›。影片註明目前不對外販售，佛利蒙工廠今年已開始生產。",
+   "src": [
+    {
+     "n": "Teslarati",
+     "u": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/"
+    },
+    {
+     "n": "TeslAnt",
+     "u": "https://teslant.com/en/news/tesla-optimus-gen-3-unveiled-video-football-sofa-autonomous-no-price-no-sale-date-2026-12"
+    },
+    {
+     "n": "TECHi",
+     "u": "https://www.techi.com/tesla-optimus-gen-3-video-outside-customers-2027/"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "從展示走到量產，看的是«產量與良率»。馬斯克的目標是 2027 年底前對外交貨，公司沒有給確定時程，也還沒有價格。",
+   "ind": [
+    "+減速器與致動器",
+    "+感測器",
+    "~製造業人力"
+   ],
+   "tags": [
+    "機器人",
+    "AI"
+   ]
+  },
+  {
+   "id": "anthropic",
+   "cat": "企業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/31 收盤",
+   "title": "Anthropic 股價跌 5.65%，1 月 5 日起有股票解禁",
+   "fact": "Anthropic 收 144.70 美元，跌 ‹5.65%›。依上市時的閉鎖期安排，1 月 5 日起最多有 «3.03 億股»可以出售。",
+   "src": [
+    {
+     "n": "StockTitan",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+     "n": "Motley Fool",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+    }
+   ],
+   "dir": "降溫",
+   "trend": "解禁不代表一定賣出，但可流通股數增加，股價通常會«提前反應»。這也會影響市場怎麼看其他準備上市的 AI 公司。",
+   "ind": [
+    "-AI 軟體股",
+    "~新股市場"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "tpu",
+   "cat": "產業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/31 彙整",
+   "title": "路透：Google 預期 2027 年自研晶片產量追上輝達",
+   "fact": "彙整報導引述路透，Google 預期代工廠 2027 年替它生產的 TPU 數量，會和«替輝達生產的差不多»。Meta 也將租用 Crux AI 2027 年大部分的 TPU 產能。‹沒有讀到路透原文›。",
+   "src": [
+    {
+     "n": "Yadkin Valley Journal 彙整",
+     "u": "https://yadvaljournal.substack.com/p/december-31-2026-daily-newsletter"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "如果屬實，自研晶片就從省錢的備案變成«主力供應»。先進製程與封裝的需求不會變少，但輝達的議價力會受到考驗。",
+   "ind": [
+    "+晶圓代工與封裝",
+    "+客製化晶片",
+    "-輝達"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "china-pmi",
+   "cat": "總經",
+   "reg": "中俄",
+   "star": 2,
+   "when": "12/31",
+   "title": "中國 12 月製造業 PMI 49.5，連三個月低於榮枯線",
+   "fact": "國家統計局公布製造業 PMI 為 «49.5»，高於 11 月的 49.4，但仍低於 50；非製造業回到 50。",
+   "src": [
+    {
+     "n": "上海有色網 SMM",
+     "u": "https://news.metal.com/newscontent/ZF4SGRJPNAD3S2HS3N75AJRCPEZSOMKS4GBHKNQ-chinas-dec-manufacturing-pmi-edges-up-to-495"
+    },
+    {
+     "n": "Stock Analysis",
+     "u": "https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/"
+    },
+    {
+     "n": "TMGM",
+     "u": "https://www.tmgm.com/eng/analysis/market-news/article/chinas-nbs-manufacturing-pmi-rises-to-495-in-december-non-manufacturing-pmi-improves-to-50-202612310132"
+    }
+   ],
+   "dir": "持續",
+   "trend": "收縮幅度變小，但«還沒回到擴張»。幅度只有 0.1，不足以判斷轉折，要看春節前的接單與出口。",
+   "ind": [
+    "~工業金屬",
+    "~機械",
+    "-內需製造業"
+   ],
+   "tags": []
+  },
+  {
+   "id": "russia-refinery",
+   "cat": "資源",
+   "reg": "中俄",
+   "star": 2,
+   "when": "12/30",
+   "title": "俄羅斯煉油能力受創，11 月底有每天 435 萬桶停擺",
+   "fact": "The Insider 整理，11 月底俄國停擺的煉油產能達每天 «435 萬桶»，一個月前是 210 萬桶。汽油價格今年漲 ‹18%›，至少 13 個地區限量銷售。",
+   "src": [
+    {
+     "n": "The Insider",
+     "u": "https://theins.press/en/economics/301029"
+    }
+   ],
+   "dir": "持續",
+   "trend": "國際能源署估 11 月俄國原油產量降近 9%。煉油廠修不快，«成品油出口»會先縮，柴油市場受到的影響可能比原油大。",
+   "ind": [
+    "+歐美煉油",
+    "-俄國石油",
+    "~柴油"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ceasefire",
+   "cat": "政策",
+   "reg": "中俄",
+   "star": 2,
+   "when": "12/31 05:01 起",
+   "title": "俄烏新年停火生效，為期約兩天",
+   "fact": "美國居中協調的新年停火，從台北時間 12 月 31 日 «05:01» 開始，到 1 月 1 日夜間為止。這裡引用的是轉述海峽時報的彙整。",
+   "src": [
+    {
+     "n": "Yadkin Valley Journal 彙整",
+     "u": "https://yadvaljournal.substack.com/p/december-31-2026-daily-newsletter"
+    }
+   ],
+   "dir": "僵持",
+   "trend": "時間很短，‹不等於和談突破›。如果雙方守住，才有機會談«能源設施»互不攻擊，這和俄國煉油與歐洲供氣直接相關。",
+   "ind": [
+    "~國防",
+    "~歐洲天然氣",
+    "~穀物"
+   ],
+   "tags": []
+  },
+  {
+   "id": "europe-stocks",
+   "cat": "總經",
+   "reg": "歐盟",
+   "star": 2,
+   "when": "12/31 收盤",
+   "title": "歐股 2026 年漲 11.9%，九連漲在最後一天停下",
+   "fact": "STOXX 600 收 662.73 點，全年漲 «11.90%»。法國 CAC 40 當天跌約 0.3%，全年只漲 2.80%；英國富時 100 收 10,954.15 點，全年漲 10.30%，連六年上漲。",
+   "src": [
+    {
+     "n": "愛爾蘭時報",
+     "u": "https://www.irishtimes.com/business/markets/2026/12/31/markets-in-europe-leave-2026-behind-with-strong-gains-over-the-year/"
+    },
+    {
+     "n": "investingLive",
+     "u": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/"
+    },
+    {
+     "n": "Business Recorder",
+     "u": "https://www.brecorder.com/news/40456196/european-shares-end-2026-with-fourth-straight-annual-gain"
+    }
+   ],
+   "dir": "分化",
+   "trend": "德國、義大利等市場休市，量很小，參考價值有限。歐股全年漲幅«勝過標普»，但油價再漲與歐洲央行可能續升息，是 2027 年的兩個壓力。",
+   "ind": [
+    "+礦業",
+    "+能源",
+    "-內需消費"
+   ],
+   "tags": []
+  },
+  {
+   "id": "mexico-copper",
+   "cat": "企業",
+   "reg": "美洲",
+   "star": 1,
+   "when": "12/31 盤中",
+   "title": "墨西哥集團盤中漲 4.9%，墨西哥未獲銅關稅豁免",
+   "fact": "墨西哥集團盤中報 220.76 披索，漲 «4.9%»，早盤一度漲 8%。公告‹沒有列出›墨西哥豁免；加拿大、歐盟、英國、日本與南韓在特定條件下可申請退稅。",
+   "src": [
+    {
+     "n": "Rio Times",
+     "u": "https://www.riotimesonline.com/grupo-mexico-stock-jumps-us-copper-tariff/"
+    },
+    {
+     "n": "Rio Times：精煉銅課稅",
+     "u": "https://www.riotimesonline.com/us-15-percent-refined-copper-tariff-mexico-2027/"
+    }
+   ],
+   "dir": "分化",
+   "trend": "旗下南方銅業在墨西哥與祕魯都有礦，«漲幅明顯小於»美國本土業者。市場先反映銅價上漲，稅負由誰吸收還沒有答案。",
+   "ind": [
+    "+銅礦",
+    "-墨西哥精煉銅出口",
+    "~智利與祕魯"
+   ],
+   "tags": []
+  },
+  {
+   "id": "airlines",
+   "cat": "產業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/31 收盤",
+   "title": "油價一漲，美國航空與郵輪股重挫",
+   "fact": "捷藍航空跌 ‹13.13%›，邊疆航空跌 10.29%，聯合航空跌 4.21%；郵輪業者挪威郵輪跌 5.06%，嘉年華跌 4.00%。",
+   "src": [
+    {
+     "n": "StockTitan",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    }
+   ],
+   "dir": "降溫",
+   "trend": "低成本航空跌最重，因為«燃油成本»占比高、票價又難調漲。油價若留在 90 美元以上，第一季財測會先受影響。",
+   "ind": [
+    "-航空",
+    "-郵輪與旅遊",
+    "+能源"
+   ],
+   "tags": []
+  },
+  {
+   "id": "hainan-space",
+   "cat": "政策",
+   "reg": "中俄",
+   "star": 1,
+   "when": "1/1",
+   "title": "海南商業航太促進條例今天施行",
+   "fact": "海南自由貿易港的商業航太促進條例共 «30 條»，去年 12 月 2 日通過，今年 1 月 1 日施行。",
+   "src": [
+    {
+     "n": "Yadkin Valley Journal 彙整",
+     "u": "https://yadvaljournal.substack.com/p/december-31-2026-daily-newsletter"
+    }
+   ],
+   "dir": "持續",
+   "trend": "海南有商業發射場，專法讓發射與產業落地有«固定規則»。對衛星星座的實際幫助，要看發射頻率有沒有提高。",
+   "ind": [
+    "+商業火箭",
+    "+衛星製造"
+   ],
+   "tags": [
+    "低軌衛星"
+   ]
+  }
+ ],
+ "market": [
+  {
+   "n": "道瓊",
+   "v": "約 49,521–49,526",
+   "c": "−0.88%",
+   "t": "12/31 收盤，兩來源不同",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  },
+  {
+   "n": "標普 500",
+   "v": "7,265.61",
+   "c": "−0.90%",
+   "t": "12/31 收盤",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  },
+  {
+   "n": "那斯達克 100",
+   "v": "27,264.36",
+   "c": "−1.06%",
+   "t": "12/31 收盤",
+   "u": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/"
+  },
+  {
+   "n": "STOXX 600",
+   "v": "662.73",
+   "c": "−0.03%",
+   "t": "12/31 收盤",
+   "u": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/"
+  },
+  {
+   "n": "日經 225",
+   "v": "61,060.46",
+   "c": "+0.50%",
+   "t": "12/30 封關",
+   "u": "https://www.hkmoneyclub.com/en/2026/12/30/kospi-drops-over-1-sk-hynix-and-samsung-fall-over-2-kioxia-jumps-4/"
+  },
+  {
+   "n": "KOSPI",
+   "v": "5,177.80",
+   "c": "−1.16%",
+   "t": "12/30 封關",
+   "u": "https://en.sedaily.com/market/2026/12/30/kospi-ends-2026-at-517780-after-topping-9000"
+  },
+  {
+   "n": "布蘭特原油",
+   "v": "90.33",
+   "c": "+7.13%",
+   "t": "12/31 結算，3 月期，美元",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  },
+  {
+   "n": "WTI 原油",
+   "v": "80.87",
+   "c": "+5.91%",
+   "t": "12/31 結算，2 月期，美元",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  },
+  {
+   "n": "黃金",
+   "v": "3,586.20",
+   "c": "+1.49%",
+   "t": "12/31 美股收盤後報導，美元",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+  },
+  {
+   "n": "白銀",
+   "v": "40.45",
+   "c": "−1.75%",
+   "t": "12/31 約 05:20，美元",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+  },
+  {
+   "n": "紐約期銅",
+   "v": "6.0310",
+   "c": "+10.06%",
+   "t": "12/31 結算，3 月期，美元／磅",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  },
+  {
+   "n": "歐洲天然氣",
+   "v": "64.75",
+   "c": "連六週下跌",
+   "t": "12/26 報導，歐元",
+   "u": "https://leprivatebanker.com/2026/12/26/eu-gas-storage-slips-to-54-95-a-record-low-for-late-december-even-as-dutch-ttf-falls-to-e64-75-on-a-sixth-weekly-loss/"
+  },
+  {
+   "n": "美元／日圓",
+   "v": "162.90",
+   "c": "盤中",
+   "t": "1/1 約 00:30",
+   "u": "https://global-view.com/market-desk/us-treasury-yields-up-sharply-at-years-ewnd/"
+  },
+  {
+   "n": "歐元／美元",
+   "v": "約 1.0550",
+   "c": "盤中",
+   "t": "1/1 約 00:30",
+   "u": "https://global-view.com/market-desk/us-treasury-yields-up-sharply-at-years-ewnd/"
+  },
+  {
+   "n": "美國十年期殖利率",
+   "v": "5.21%",
+   "c": "+15 個基點",
+   "t": "12/31 財政部日資料",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  }
+ ],
+ "profit": [],
+ "cal": [
+  [
+   "1/1",
+   "五",
+   "",
+   "美國晶片限制與精煉銅 15% 關稅生效；美股休市",
+   1
+  ],
+  [
+   "1/1",
+   "五",
+   "",
+   "歐盟停止進口俄國液化天然氣",
+   1
+  ],
+  [
+   "1/1",
+   "五",
+   "",
+   "阿根廷黃豆出口稅開始逐月調降；俄烏新年停火到夜間結束",
+   0
+  ],
+  [
+   "1/4",
+   "一",
+   "",
+   "日韓、美股新年開盤；IonQ 納入標普中型股 400 指數",
+   0
+  ],
+  [
+   "1/5",
+   "二",
+   "",
+   "美國主管機關執行個股永續合約暫停令的期限",
+   0
+  ],
+  [
+   "1/5",
+   "二",
+   "",
+   "Anthropic 股票開始解禁，最多 3.03 億股",
+   0
+  ],
+  [
+   "1/5",
+   "二",
+   "11:00",
+   "三星 CES 發表會",
+   0
+  ],
+  [
+   "1/5",
+   "二",
+   "23:00",
+   "美國 ISM 製造業指數、職缺數",
+   0
+  ],
+  [
+   "1/6",
+   "三",
+   "",
+   "歐元區通膨",
+   0
+  ],
+  [
+   "1/6",
+   "三",
+   "",
+   "CES 開展（至 1/9）",
+   0
+  ],
+  [
+   "1/8",
+   "五",
+   "21:30",
+   "美國 12 月就業報告",
+   1
+  ],
+  [
+   "1/10",
+   "日",
+   "",
+   "中國暫緩稀土擴大管制，公告所載到期日（續延公告未發布）",
+   1
+  ],
+  [
+   "1/13",
+   "三",
+   "21:30",
+   "美國 12 月消費者物價",
+   1
+  ]
+ ],
+ "hot_min": 3,
+ "gaps": [
+  "台股 12/29、12/30、12/31 三個交易日都沒有更新：沒有雲端瀏覽器，證交所與兩個指標網站這次都開不了。八檔全部保留 12/28 的價量與原本的指標日期。",
+  "中央社報導 12/31 台股封關收 38,835.27 點、台積電收 2,150 元。這不是證交所原始資料，也沒有成交量，所以沒有寫進個股圖表。",
+  "道瓊收盤有 49,520.78 與 49,525.96 兩種數字，因此只列範圍。",
+  "十年期殖利率：Motley Fool 寫降到 5.06%，那是前一天的水準；這裡採財政部日資料 5.21%。",
+  "加拿大汽車關稅只看到各家標題，內文都打不開；生效日、是否已簽署與實際有效稅率沒有確認。",
+  "那斯達克 100 與 STOXX 600 的漲跌幅，是用 12/30 與 12/31 收盤點位算出來的。",
+  "白銀沿用 12/31 清晨的數字，歐洲天然氣沿用 12/26 的報導；12/31 歐洲天然氣期貨據報漲逾 4%，但沒有查到價位。日圓與歐元是盤中價。",
+  "布蘭特改用 3 月合約，前一天同合約為 84.32 美元，不能直接和昨天列的 87.03 美元（2 月合約）相比。",
+  "Google TPU、俄烏停火與海南條例取自同一份彙整電子報，沒有讀到原始報導；TPU 那則的原始發稿日期也沒有確認。",
+  "中國 PMI 的新訂單、生產等分項沒有查到。日韓股市休市，沒有查到過去 24 小時合適的日韓新聞，也沒有前 500 大企業的財報公布。"
+ ]
+}
