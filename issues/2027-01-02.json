@@ -1,0 +1,741 @@
+{
+ "date": "2027-01-02",
+ "wd": "週六",
+ "made": "2027/01/02 06:52",
+ "lead": "韓國 12 月出口翻倍，«晶片占比過半»；美國禁中國車 15 年，北京揚言反制",
+ "sum": "韓國 12 月晶片出口年增約 «258%»，全年出口首度破兆美元。美國對中國車與晶片同時收緊，歐盟全面停買俄國液化天然氣。川普說打伊朗「並非迫在眉睫」，但‹沒有排除›。全球主要股市元旦休市，接下來看«週一開盤»與北京的反制內容。",
+ "items": [
+  {
+   "id": "korea-exports",
+   "cat": "總經",
+   "reg": "日韓",
+   "star": 3,
+   "when": "1/1",
+   "title": "韓國 12 月出口翻倍，晶片占比過半",
+   "fact": "12 月出口 «1,413 億美元»，年增 103.3%；晶片出口 744.5 億美元，年增約 258%。2026 全年出口 1.19 兆美元，首度破兆，其中晶片 5,342 億美元，年增 208%。",
+   "src": [
+    {
+     "n": "Korea Times／韓聯社",
+     "u": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+    },
+    {
+     "n": "首爾經濟日報",
+     "u": "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "成長大半來自«記憶體漲價»：DDR5 合約價從 2025 年平均 7.7 美元，漲到去年第四季的 49 美元。全年出口增額約四分之三靠晶片，‹集中度變高›，價格一回檔影響就大。",
+   "ind": [
+    "+記憶體",
+    "+伺服器",
+    "-採購記憶體的電子廠",
+    "~韓元"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "car-ban",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 3,
+   "when": "12/31–1/1",
+   "title": "川普簽署禁令，中國車至少 15 年進不了美國",
+   "fact": "法律禁止進口、製造與銷售和中國、俄羅斯、伊朗、北韓有關的車輛，為期至少 «15 年»，部分連網軟硬體也在內。北京表示將採取‹反制措施›，查到的資料還沒有列出具體內容。",
+   "src": [
+    {
+     "n": "Yadkin Valley Journal 彙整",
+     "u": "https://yadvaljournal.substack.com/p/january-1-2027-daily-newsletter"
+    },
+    {
+     "n": "CNN（標題）",
+     "u": "https://www.cnn.com/2026/12/31/business/trump-china-car-ban-hnk"
+    },
+    {
+     "n": "France 24（標題）",
+     "u": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "中國品牌在美國本來就幾乎沒有銷量，真正受考驗的是«供應鏈»：車用軟體、通訊模組與零件來源都要重新盤點。中國車廠會更倚重歐洲、拉美與中東。",
+   "ind": [
+    "+美國車廠",
+    "-中國車廠",
+    "-中國車用電子",
+    "~連網車零件"
+   ],
+   "tags": []
+  },
+  {
+   "id": "chip-law",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 3,
+   "when": "1/1–1/2",
+   "title": "美國晶片出口法不經川普簽署成為法律",
+   "fact": "川普表示不簽也不否決，法案依程序自動成法。銷往中國與澳門的晶片，單款不得超過美國國內出貨量的 «50%»，先進晶片須能追蹤位置。罰款上限據報從 30 萬升到 120 萬美元。",
+   "src": [
+    {
+     "n": "Company Chronicle",
+     "u": "https://thecompanychronicle.com/story/us-chip-export-law-takes-effect-without-trump-signature-january-1-2027"
+    },
+    {
+     "n": "Political.org",
+     "u": "https://political.org/2027/01/01/us-chip-curbs-on-china-set-to-become-law-without-trumps-signature/"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "報導對成法日有 1 月 1 日與 2 日兩種說法，‹白宮與國會都還沒有正式確認›。設備限制給盟國 150 天對齊，艾司摩爾與東京威力科創會是下一個焦點；北京據報在考慮«限制稀土»。",
+   "ind": [
+    "-AI 晶片出口商",
+    "-半導體設備",
+    "+中國自研晶片",
+    "~稀土"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "oil-iran",
+   "cat": "資源",
+   "reg": "中東",
+   "star": 3,
+   "when": "1/1",
+   "title": "川普說打伊朗「並非迫在眉睫」，但沒有排除",
+   "fact": "川普在跨年活動上說，目前沒有«迫在眉睫»的行動，又批評伊朗行為不當。另有媒體引述消息人士，說他會在‹幾天內›決定。布蘭特 12 月 31 日結算價為 90.33 美元，元旦沒有新的結算價。",
+   "src": [
+    {
+     "n": "愛爾蘭時報",
+     "u": "https://www.irishtimes.com/world/us/2027/01/01/trump-say-nothing-imminent-on-iran-amid-worries-of-new-strikes/"
+    },
+    {
+     "n": "UNISHKA 彙整",
+     "u": "https://unishka.substack.com/p/trump-downplays-immediate-strike"
+    },
+    {
+     "n": "WOAI／耶路撒冷郵報",
+     "u": "https://woai.iheart.com/featured/san-antonios-first-news/content/2027-01-01-report-trump-to-decide-within-days-on-iran-strikes/"
+    }
+   ],
+   "dir": "僵持",
+   "trend": "油價在最後交易日已先漲 7.1%，反映開戰風險。口氣放軟有機會讓«風險溢價»縮小，但決定還沒做，週一開盤容易大幅跳動。伊朗正推動六國區域會談，是否成局也要看。",
+   "ind": [
+    "~石油與天然氣",
+    "~航空",
+    "-石化",
+    "+國防"
+   ],
+   "tags": []
+  },
+  {
+   "id": "hormuz",
+   "cat": "資源",
+   "reg": "中東",
+   "star": 2,
+   "when": "12/31–1/1",
+   "title": "荷莫茲 12 月有 22 艘船遭擊中，通行量仍低",
+   "fact": "海事單位確認 12 月在海峽內有 «22 艘»船遭擊中。印度官員說，一艘油輪在荷莫茲附近遭投射物擊中，‹兩名船員失蹤›，責任歸屬未定。",
+   "src": [
+    {
+     "n": "UNISHKA 彙整",
+     "u": "https://unishka.substack.com/p/trump-downplays-immediate-strike"
+    }
+   ],
+   "dir": "持續",
+   "trend": "通行量統計差很多：公開船位訊號每天約 8 艘，軍方協助通行的統計約 39 艘。兩者算法不同，但都«遠低於»危機前的約 85 艘，運費與保險不容易降。",
+   "ind": [
+    "-航運",
+    "-亞洲煉油廠",
+    "+油輪運價",
+    "~海上保險"
+   ],
+   "tags": []
+  },
+  {
+   "id": "eu-lng",
+   "cat": "資源",
+   "reg": "歐盟",
+   "star": 3,
+   "when": "1/1",
+   "title": "歐盟全面停買俄國液化天然氣",
+   "fact": "長約也從 1 月 1 日起禁止，27 國適用。去年前 11 個月，俄國占歐盟液化天然氣進口 «15%»，美國占 63%。俄國管線氣長約要到今年 9 月底至 11 月初才終止。",
+   "src": [
+    {
+     "n": "EU Perspectives",
+     "u": "https://euperspectives.eu/2027/01/eu-ends-russian-lng-imports/"
+    },
+    {
+     "n": "Political.org（標題）",
+     "u": "https://political.org/2027/01/01/eus-full-ban-on-russian-liquefied-natural-gas-takes-effect/"
+    },
+    {
+     "n": "PIQ Markets（標題）",
+     "u": "https://piqmarkets.com/story/eu-russian-lng-ban-takes-effect-january-1-with-gas-storage-at-54-84"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "儲氣率據報只有 «54.84%»，這時少一個來源，緩衝更薄。歐洲會更依賴美國貨，並和亞洲搶船貨。國際能源署的壓力情境是三月底儲氣‹低於一成›，前提是天冷加上荷莫茲受阻。",
+   "ind": [
+    "+美國液化天然氣",
+    "-歐洲化工與肥料",
+    "-俄國天然氣",
+    "~亞洲買家"
+   ],
+   "tags": []
+  },
+  {
+   "id": "byd",
+   "cat": "企業",
+   "reg": "中俄",
+   "star": 2,
+   "when": "1/1",
+   "title": "比亞迪全年銷量幾乎沒成長，海外大增 76.5%",
+   "fact": "2026 年賣出 460.6 萬輛，只比前一年多 «3,338 輛»。海外賣出 185.3 萬輛，占比從約 23% 升到 40%。12 月銷量 48.4 萬輛，年增約 15%。",
+   "src": [
+    {
+     "n": "GlobalChinaEV",
+     "u": "https://www.globalchinaev.com/post/byd-overseas-sales-pass-1-85-million-as-2026-total-barely-grows"
+    },
+    {
+     "n": "EVXL（標題）",
+     "u": "https://evxl.co/2027/01/01/byd-2026-sales-4-6-million-exports-hide-slide-at-home/"
+    }
+   ],
+   "dir": "分化",
+   "trend": "海外多賣約 80 萬輛，總量卻持平，代表‹中國本地銷量明顯萎縮›。成長改靠«出口與海外設廠»，各國關稅與美國禁令的影響會愈來愈大。",
+   "ind": [
+    "+汽車海運",
+    "+海外充電設備",
+    "-中國經銷商",
+    "~歐洲車廠"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ev-startups",
+   "cat": "企業",
+   "reg": "中俄",
+   "star": 2,
+   "when": "1/1",
+   "title": "零跑全年交車破百萬，小米沒有達標",
+   "fact": "零跑 2026 年交車 «100.3 萬輛»，年增 68%，今年目標 140 萬輛。小鵬 45.5 萬輛、蔚來 40.4 萬輛，都是新高；小米逾 43 萬輛，‹低於 55 萬輛目標›。",
+   "src": [
+    {
+     "n": "CnEVPost",
+     "u": "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/"
+    }
+   ],
+   "dir": "分化",
+   "trend": "12 月差距更清楚：零跑年增 97%、小鵬年增 61%，蔚來與理想則分別年減 26% 與 6%。平價車型與出口推動成長，«高價車»的買氣較弱。",
+   "ind": [
+    "+車用電池",
+    "~自駕晶片",
+    "-高價電動車"
+   ],
+   "tags": []
+  },
+  {
+   "id": "evergrande",
+   "cat": "企業",
+   "reg": "中俄",
+   "star": 2,
+   "when": "12/31",
+   "title": "恆大主要地產子公司遭法院宣告破產",
+   "fact": "廣州中級法院宣告恆大地產集團破產，理由是‹無力清償到期債務、資產不足以抵債›，也沒有人提出重整或和解。另有報導標題稱，債權人主張金額達 «1.2 兆人民幣»。",
+   "src": [
+    {
+     "n": "法新社／FMT",
+     "u": "https://www.freemalaysiatoday.com/category/business/2027/01/01/china-court-declares-main-evergrande-property-unit-bankrupt"
+    },
+    {
+     "n": "彭博（標題）",
+     "u": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt"
+    },
+    {
+     "n": "Poland Insight（標題）",
+     "u": "https://polandinsight.com/evergrande-hengda-bankruptcy/"
+    }
+   ],
+   "dir": "持續",
+   "trend": "這是收尾，不是新的爆雷，市場早已預期。重點在«清算能拿回多少»，會成為其他違約房企的參考。中國新屋價格已連跌超過三年半。",
+   "ind": [
+    "-中國房地產",
+    "-建材",
+    "~中國的銀行"
+   ],
+   "tags": []
+  },
+  {
+   "id": "canada-auto",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/31 簽署",
+   "title": "加拿大汽車關稅 35% 已簽，等公報刊登才生效",
+   "fact": "川普簽署公告，把加拿大汽車與零件關稅從 25% 調到 «35%»。要等商務部在聯邦公報刊登通知，一週內才會生效；截至 12 月 31 日晚間‹還沒有刊登›。",
+   "src": [
+    {
+     "n": "Rio Times",
+     "u": "https://www.riotimesonline.com/the-big-read-mexico-1-january-2027/"
+    },
+    {
+     "n": "NBC News（標題）",
+     "u": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "符合美墨加協定的車，只對«非美國製造的部分»課稅，實際負擔會低於 35%。加拿大總理卡尼說這項關稅毫無道理，是否報復是下一步。",
+   "ind": [
+    "-加拿大汽車",
+    "-汽車零件",
+    "~美國車價"
+   ],
+   "tags": []
+  },
+  {
+   "id": "nvidia-year",
+   "cat": "企業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/31 收官",
+   "title": "輝達 2026 年跌約 28%，市值少約 1.3 兆美元",
+   "fact": "輝達去年股價下跌約 ‹28%›，是 2022 年以來最差的一年，市值減少約 «1.3 兆美元»。",
+   "src": [
+    {
+     "n": "Investing.com（經彙整轉述）",
+     "u": "https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100"
+    },
+    {
+     "n": "Yadkin Valley Journal 彙整",
+     "u": "https://yadvaljournal.substack.com/p/january-1-2027-daily-newsletter"
+    }
+   ],
+   "dir": "降溫",
+   "trend": "韓國晶片出口創新高，輝達股價卻大跌，說明 AI 需求仍強，但«利潤分配»在改變：記憶體變貴，雲端業者又推自研晶片。新的出口法再加一層變數。",
+   "ind": [
+    "-AI 晶片",
+    "+客製化晶片",
+    "~伺服器供應鏈"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "starcloud",
+   "cat": "產業",
+   "reg": "美洲",
+   "star": 2,
+   "when": "12/31",
+   "title": "美國核准 Starcloud 最多 8.8 萬顆太空資料中心衛星",
+   "fact": "聯邦通訊委員會 12 月 31 日核准，這家輝達投資的新創最多可部署 «88,000 顆»衛星，在軌道上做 AI 運算。Engadget 稱這是第二家獲准的同類業者。",
+   "src": [
+    {
+     "n": "Yadkin Valley Journal 彙整",
+     "u": "https://yadvaljournal.substack.com/p/january-1-2027-daily-newsletter"
+    },
+    {
+     "n": "Via Satellite（標題）",
+     "u": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/"
+    },
+    {
+     "n": "Engadget（標題）",
+     "u": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "核准的是上限，‹不等於資金與發射運力已到位›。太空運算想避開地面的電力與用地限制，成敗要看«發射成本與散熱»，太空垃圾也會引來更多監管。",
+   "ind": [
+    "+火箭發射",
+    "+衛星製造",
+    "+太空太陽能板",
+    "~地面資料中心"
+   ],
+   "tags": [
+    "低軌衛星",
+    "AI"
+   ]
+  },
+  {
+   "id": "china-ai-law",
+   "cat": "政策",
+   "reg": "中俄",
+   "star": 2,
+   "when": "12/31",
+   "title": "中國公布 AI 法草案全文，徵求意見到 1 月 29 日",
+   "fact": "這是全國性的人工智慧法草案，內容包含«極端風險»管控與罰則，意見徵求到 1 月 29 日為止。",
+   "src": [
+    {
+     "n": "NPC Observer（經彙整轉述）",
+     "u": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
+    },
+    {
+     "n": "Yadkin Valley Journal 彙整",
+     "u": "https://yadvaljournal.substack.com/p/january-1-2027-daily-newsletter"
+    }
+   ],
+   "dir": "持續",
+   "trend": "先前多靠部門規章，現在往«全國性法律»走，模型業者的合規成本會上升。草案還會修改，‹條文細節這次沒有讀到›。",
+   "ind": [
+    "-中國 AI 模型業者",
+    "+資安與稽核",
+    "~外商 AI 服務"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "truce",
+   "cat": "政策",
+   "reg": "中俄",
+   "star": 2,
+   "when": "1/2 05:01",
+   "title": "俄烏 48 小時停火結束，雙方互控違反數千次",
+   "fact": "俄方稱烏克蘭違反 4,007 次，烏方稱俄國違反 5,726 次，報導說停火«大致守住»。元旦前一天雙方各交換 350 名戰俘。",
+   "src": [
+    {
+     "n": "France 24／Yahoo",
+     "u": "https://uk.news.yahoo.com/russia-ukraine-accuse-other-violations-215901271.html"
+    },
+    {
+     "n": "Kiprinform（標題）",
+     "u": "https://www.kiprinform.com/en/news/new-year-truce-over-russia-and-ukraine-accuse-each-other-of-thousands-of-breaches/"
+    }
+   ],
+   "dir": "僵持",
+   "trend": "第三次停火預定在 1 月 6 日至 8 日。克里姆林宮說最快 1 月再談，美方則說‹還沒有確定›。對市場來說，要看«能源設施»會不會再被攻擊。",
+   "ind": [
+    "~國防",
+    "~歐洲天然氣",
+    "~穀物"
+   ],
+   "tags": []
+  },
+  {
+   "id": "brazil-oil-tax",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 1,
+   "when": "1/1 起",
+   "title": "巴西原油出口稅 12% 再延 60 天",
+   "fact": "巴西把 12% 原油出口稅從 1 月 1 日起再延 «60 天»。這項稅去年 3 月開徵，到 11 月已收 194 億里拉；巴西石油前三季為此負擔約 99.7 億里拉（含柴油）。",
+   "src": [
+    {
+     "n": "Brazil Stock Guide",
+     "u": "https://brazilstockguide.com/commodities/brazil-oil-export-tax-extension-2027/"
+    }
+   ],
+   "dir": "持續",
+   "trend": "原本是臨時措施，卻一延再延，油價愈高政府愈難放手。銷往歐盟的原油稅率只有 «6%»，可能引導部分出口轉向歐洲。",
+   "ind": [
+    "-巴西石油與獨立油商",
+    "+巴西財政",
+    "~歐洲煉油"
+   ],
+   "tags": []
+  },
+  {
+   "id": "mexico-oil",
+   "cat": "總經",
+   "reg": "美洲",
+   "star": 1,
+   "when": "12/30 公布",
+   "title": "墨西哥前 11 月石油收入實質減少 8.6%",
+   "fact": "墨西哥 2026 年 1 至 11 月公共石油收入約 1 兆披索，扣掉通膨‹減少 8.6%›，比計畫少 885 億披索。單看 11 月則年增 «93.8%»。",
+   "src": [
+    {
+     "n": "Rio Times",
+     "u": "https://www.riotimesonline.com/the-big-read-mexico-1-january-2027/"
+    }
+   ],
+   "dir": "分化",
+   "trend": "財政部說，減少是因為前一年有一筆給國營石油公司的特別撥款，«比較基期»偏高。油價若留在高檔，財政壓力會減輕，但產量才是長期問題。",
+   "ind": [
+    "~墨西哥國營石油",
+    "~墨西哥公債"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ohio-dc",
+   "cat": "政策",
+   "reg": "美洲",
+   "star": 1,
+   "when": "12/31",
+   "title": "俄亥俄州立法管資料中心用電與用水",
+   "fact": "州長德懷恩簽署 HB 176，訂出全州一致的資料中心«用電與用水»規則，並調整租稅優惠。",
+   "src": [
+    {
+     "n": "ABC 6（經彙整轉述）",
+     "u": "https://abc6onyourside.com/news/local/dewine-signs-data-center-regulations-vetoes-rental-housing-bill-as-deadline-approaches"
+    },
+    {
+     "n": "Yadkin Valley Journal 彙整",
+     "u": "https://yadvaljournal.substack.com/p/january-1-2027-daily-newsletter"
+    }
+   ],
+   "dir": "升溫",
+   "trend": "地方對資料中心的態度從搶著補助，轉向«要求自付成本»。規則明確有助業者規劃，但優惠縮水會影響選址。",
+   "ind": [
+    "-資料中心開發商",
+    "+自備電源設備",
+    "~電力公司"
+   ],
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "avio",
+   "cat": "企業",
+   "reg": "歐盟",
+   "star": 1,
+   "when": "12/31",
+   "title": "義大利重啟審查 ICEYE 收購火箭商 Avio",
+   "fact": "雷達衛星業者 ICEYE 出價 «20.5 億歐元»收購 Avio。義大利證券主管機關 12 月 16 日暫停審查，31 日恢復，預定 1 月 7 日結束。",
+   "src": [
+    {
+     "n": "LaPresse（經彙整轉述）",
+     "u": "https://uk.lapresse.it/economy-en/2026/12/30/avio-consob-reopens-iceyes-takeover-bid-deadline-until-january-7/"
+    },
+    {
+     "n": "Yadkin Valley Journal 彙整",
+     "u": "https://yadvaljournal.substack.com/p/january-1-2027-daily-newsletter"
+    }
+   ],
+   "dir": "持續",
+   "trend": "衛星業者買火箭公司，是想把«製造到發射»握在自己手上。歐洲發射運力有限，又牽涉國防，‹政府態度›可能比價格更關鍵。",
+   "ind": [
+    "+歐洲航太",
+    "+衛星製造",
+    "~國防"
+   ],
+   "tags": [
+    "低軌衛星"
+   ]
+  }
+ ],
+ "market": [
+  {
+   "n": "道瓊",
+   "v": "約 49,521–49,526",
+   "c": "−0.88%",
+   "t": "12/31 收盤，兩來源不同",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  },
+  {
+   "n": "標普 500",
+   "v": "7,265.61",
+   "c": "−0.90%",
+   "t": "12/31 收盤",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  },
+  {
+   "n": "那斯達克 100",
+   "v": "27,264.36",
+   "c": "−1.06%",
+   "t": "12/31 收盤",
+   "u": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/"
+  },
+  {
+   "n": "STOXX 600",
+   "v": "662.73",
+   "c": "−0.03%",
+   "t": "12/31 收盤",
+   "u": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/"
+  },
+  {
+   "n": "日經 225",
+   "v": "61,060.46",
+   "c": "+0.50%",
+   "t": "12/30 封關",
+   "u": "https://www.hkmoneyclub.com/en/2026/12/30/kospi-drops-over-1-sk-hynix-and-samsung-fall-over-2-kioxia-jumps-4/"
+  },
+  {
+   "n": "KOSPI",
+   "v": "5,177.80",
+   "c": "−1.16%",
+   "t": "12/30 封關",
+   "u": "https://en.sedaily.com/market/2026/12/30/kospi-ends-2026-at-517780-after-topping-9000"
+  },
+  {
+   "n": "布蘭特原油",
+   "v": "90.33",
+   "c": "+7.13%",
+   "t": "12/31 結算，3 月期，美元",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  },
+  {
+   "n": "WTI 原油",
+   "v": "80.87",
+   "c": "+5.91%",
+   "t": "12/31 結算，2 月期，美元",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  },
+  {
+   "n": "黃金",
+   "v": "3,586.20",
+   "c": "+1.49%",
+   "t": "12/31 美股收盤後報導，美元",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+  },
+  {
+   "n": "白銀",
+   "v": "40.45",
+   "c": "−1.75%",
+   "t": "12/31 約 05:20，美元",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+  },
+  {
+   "n": "紐約期銅",
+   "v": "6.0310",
+   "c": "+10.06%",
+   "t": "12/31 結算，3 月期，美元／磅",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  },
+  {
+   "n": "倫敦銅",
+   "v": "12,238",
+   "c": "+1.9%",
+   "t": "1/1 報導，美元／噸",
+   "u": "https://www.riotimesonline.com/the-big-read-mexico-1-january-2027/"
+  },
+  {
+   "n": "歐洲天然氣",
+   "v": "64.75",
+   "c": "連六週下跌",
+   "t": "12/26 報導，歐元",
+   "u": "https://leprivatebanker.com/2026/12/26/eu-gas-storage-slips-to-54-95-a-record-low-for-late-december-even-as-dutch-ttf-falls-to-e64-75-on-a-sixth-weekly-loss/"
+  },
+  {
+   "n": "美元／日圓",
+   "v": "162.90",
+   "c": "盤中",
+   "t": "1/1 約 00:30",
+   "u": "https://global-view.com/market-desk/us-treasury-yields-up-sharply-at-years-ewnd/"
+  },
+  {
+   "n": "歐元／美元",
+   "v": "約 1.0550",
+   "c": "盤中",
+   "t": "1/1 約 00:30",
+   "u": "https://global-view.com/market-desk/us-treasury-yields-up-sharply-at-years-ewnd/"
+  },
+  {
+   "n": "美國十年期殖利率",
+   "v": "5.21%",
+   "c": "+15 個基點",
+   "t": "12/31 財政部日資料",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  }
+ ],
+ "profit": [],
+ "cal": [
+  [
+   "1/4",
+   "一",
+   "",
+   "日韓、台股、美股新年開盤；IonQ 納入標普中型股 400 指數",
+   1
+  ],
+  [
+   "1/5",
+   "二",
+   "",
+   "美國主管機關執行個股永續合約暫停令的期限",
+   0
+  ],
+  [
+   "1/5",
+   "二",
+   "",
+   "Anthropic 股票開始解禁，最多 3.03 億股",
+   0
+  ],
+  [
+   "1/5",
+   "二",
+   "11:00",
+   "三星 CES 發表會",
+   0
+  ],
+  [
+   "1/5",
+   "二",
+   "23:00",
+   "美國 ISM 製造業指數、職缺數",
+   0
+  ],
+  [
+   "1/6",
+   "三",
+   "",
+   "歐元區通膨",
+   0
+  ],
+  [
+   "1/6",
+   "三",
+   "",
+   "CES 開展（至 1/9）",
+   0
+  ],
+  [
+   "1/6",
+   "三",
+   "",
+   "俄烏預定第三次停火（至 1/8）",
+   0
+  ],
+  [
+   "1/7",
+   "四",
+   "",
+   "墨西哥 12 月通膨",
+   0
+  ],
+  [
+   "1/7",
+   "四",
+   "",
+   "義大利結束審查 ICEYE 收購 Avio",
+   0
+  ],
+  [
+   "1/8",
+   "五",
+   "21:30",
+   "美國 12 月就業報告",
+   1
+  ],
+  [
+   "1/10",
+   "日",
+   "",
+   "中國暫緩稀土擴大管制，公告所載到期日（是否隨貿易休戰延長，未確認）",
+   1
+  ],
+  [
+   "1/13",
+   "三",
+   "21:30",
+   "美國 12 月消費者物價",
+   1
+  ]
+ ],
+ "hot_min": 3,
+ "gaps": [
+  "更正：昨天寫美國晶片出口限制已在 1 月 1 日生效，說得太肯定。今天查到的報導稱法案不經簽署成法，日期有 1 月 1 日與 2 日兩種，也沒有白宮或國會的正式確認；各項限制的實際適用日沒有查到。",
+  "美股、歐股、日韓與台股 1 月 1 日都休市，行情沿用最後交易日或前期數字，日期標在各欄。",
+  "台股個股仍停在 12/28：這次沒有雲端瀏覽器，證交所頁面打不開，12/29 至 12/31 的價量沒有補上；兩個指標網站這次沒有查。1 月 1 日休市，沒有新資料。",
+  "中國車禁令：彙整電子報以外只看到各家標題，內文沒有讀到；適用車型年份、零件門檻與例外條款未確認。",
+  "輝達年度跌幅、中國 AI 法草案、俄亥俄州法案與 Avio 收購案，都是根據彙整電子報的轉述，原始頁面沒有讀到；Starcloud 另有多家媒體標題可對照。",
+  "歐盟儲氣率 54.84% 與恆大債權 1.2 兆人民幣取自報導標題，內文沒有讀到。歐洲天然氣最新價位沒有查到。",
+  "荷莫茲通行量有每天約 8 艘與約 39 艘兩種統計，定義不同，沒有選定其中一個。",
+  "比亞迪 12 月年增率與海外增加量，是用報導中的銷量算出來的。小米只公布全年逾 43 萬輛，沒有精確數字。",
+  "過去 24 小時沒有查到合適的日本新聞，也沒有查到前 500 大企業公布財報；機器人類沒有夠分量的新消息，所以沒有收錄。"
+ ]
+}
